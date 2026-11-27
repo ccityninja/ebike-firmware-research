@@ -1,0 +1,7 @@
+# Obsidian
+.obsidian/
+.trash/
+.DS_Store
+
+# Local scratch (none should be committed)
+*.log
