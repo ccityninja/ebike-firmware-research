@@ -161,7 +161,7 @@ Every tracked file in the repository (86), grouped by directory. Each entry link
 | [`binwalk-extractor.md`](05-Tools/Scripts/binwalk-extractor.md) | binwalk |
 | [`bms-smbus-decoder.md`](05-Tools/Scripts/bms-smbus-decoder.md) | BMS / SMBus Sniffing |
 | [`can-sniffer.md`](05-Tools/Scripts/can-sniffer.md) | SocketCAN + can-utils |
-| [`check_wikilinks.py`](05-Tools/Scripts/check_wikilinks.py) | validate every `[[wikilink]]` in the vault |
+| [`check_wikilinks.py`](05-Tools/Scripts/check_wikilinks.py) | validate every Obsidian wiki-style link in the vault |
 | [`extract_firmware.py`](05-Tools/Scripts/extract_firmware.py) | binwalk wrapper — recursive extraction + entropy scan |
 | [`find_ebike_functions.py`](05-Tools/Scripts/find_ebike_functions.py) | Ghidra Jython helper — locate limiter/throttle/PAS/BMS routines |
 | [`patch_binary.py`](05-Tools/Scripts/patch_binary.py) | apply byte/instruction/checksum patches from a YAML spec, with verification |
