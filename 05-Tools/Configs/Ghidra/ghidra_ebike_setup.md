@@ -6,7 +6,7 @@ date_created: "2026-11-28"
 related:
   - "[[05-Tools/Workflows/Static Analysis]]"
   - "[[05-Tools/Workflows/Firmware Extraction]]"
-  - "[[05-Tools/Scripts/find_ebike_functions]]"
+  - "[[05-Tools/Scripts/find_ebike_functions.py]]"
 ---
 
 # Ghidra Config for eBike Firmware
