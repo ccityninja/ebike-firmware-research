@@ -1,10 +1,11 @@
 ---
 title: Ananda (M60, M100, M129, M600) — Mid-Drive Controllers, CAN Frame IDs & Reverse-Engineering Status
+status: active-research
 vendor: Ananda Drive Techniques (Suzhou)
 mcu: STM32F103-class (per community RE; not vendor-confirmed)
 bus: CAN (display link, Bafang-compatible CAN IDs); UART on some variants
-status: active-research — NO open-source firmware exists
 tags: [ebike, firmware, ananda, stm32, can, mid-drive]
+evidence: hypothesis
 ---
 
 # 1. Overview & Ecosystem

@@ -1,4 +1,6 @@
 ---
+title: "SocketCAN + can-utils"
+status: draft
 tags: [tool, cheatsheet, reference, can, protocol]
 tool_name: "SocketCAN + can-utils"
 category: "Protocol Analysis"

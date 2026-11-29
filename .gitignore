@@ -12,3 +12,7 @@ __pycache__/
 .venv/
 .venv-tests/
 .pytest_cache/
+
+# Node cache used by local markdownlint runs
+.npmcache/
+node_modules/

@@ -1,13 +1,14 @@
 ---
 title: Bafang eBike Motor Firmware & Hardware Hacking — Technical Reference
+status: reference
 type: analysis
 brand: Bafang
 scope: firmware / bus protocol / derestriction / BMS-charger handshake bypass
-status: working-reference
 author: research-subagent (authorized embedded security research)
 created: 2026-11-28
 tags: [bafang, ebike, firmware, CAN, UART, STC15, GD32F303, STM32, BMS, derestriction, SWD, BESST]
 related: ["[[00-Meta/MOCs/Master Index]]", "[[02-Analysis/Notes/Bosch]]", "[[02-Analysis/Notes/TSDZ2]]"]
+evidence: cited
 ---
 
 # Bafang — Firmware, Bus Protocol, Hardware & Handshake Bypass
@@ -896,7 +897,7 @@ Error code `0x22` in Luna's firmware enum is literally **`LUNA_ERROR_BMS_COMMUNI
 | Drive generation | Does a dumb battery work? | Evidence |
 |-----------------|---------------------------|----------|
 | **BBS01/BBS02/BBSHD (UART)** | **Yes.** Classic builds use any 36–52 V pack with B+ / B− only. | BBS-FW and every BBS programming guide assume a dumb pack; "support lower voltage cutoff for use with e.g. 36V battery" implies chemistry/BMS is user's problem, not comms. ([bbs-fw](https://github.com/danielnilsson9/bbs-fw)) |
-| **M400/M420 (UART)** | Usually **yes** — UART packs report SOC but the motor runs. Vendor Q&A on 36→48 V swaps: see [Bafang M400 battery replacement: UART vs CAN](https://industrialmonitordirect.com/blogs/knowledgebase/bafang-m400-battery-replacement-uart-vs-can-36v-to-48v). |
+| **M400/M420 (UART)** | Usually **yes** — UART packs report SOC but the motor runs. | Vendor Q&A on 36→48 V swaps: [Bafang M400 battery replacement: UART vs CAN](https://industrialmonitordirect.com/blogs/knowledgebase/bafang-m400-battery-replacement-uart-vs-can-36v-to-48v). |
 | **M500/M510/M560/M600/M620 (CAN)** | **No, not cleanly.** New motors have a **dedicated battery communication connector** and there is no drop-in battery that matches ([r/bafang](https://www.reddit.com/r/bafang/comments/1ljv2ua/any_batteries_for_new_can_protocol_bafang_motors/)); error 30-class comms faults follow. | |
 | **M800 and later** | Assume **no**, and assume the display mediates it too (display is an active node between controller and BMS). | [OpenBattery diagnose](https://open-battery.org/docs/bafang/bt-f07-f08/diagnose/) |
 

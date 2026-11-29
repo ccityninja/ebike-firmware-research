@@ -1,4 +1,6 @@
 ---
+title: "Workflow — Dynamic Analysis (GDB / OpenOCD / CAN sniffing)"
+status: draft
 tags: [workflow, dynamic-analysis, gdb, openocd, can, sniffing]
 date_created: "2026-11-28"
 related:

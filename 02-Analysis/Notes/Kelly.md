@@ -1,10 +1,11 @@
 ---
 title: Kelly Controls KLS / KBS / KEB — Broadcast CAN, KLS Config & Speed Limits
+status: active-research
 vendor: Kelly Controls (SinoKelly, Ningbo)
 mcu: proprietary 32-bit (KLS series); some 16-bit on KBS
 bus: RS-232 (config + Bluetooth dongle), CAN 2.0B / J1939 broadcast (optional or default by model)
-status: active-research
 tags: [ebike, firmware, kelly, kls, can, j1939]
+evidence: cited
 ---
 
 # 1. Overview & Ecosystem

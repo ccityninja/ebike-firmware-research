@@ -1,4 +1,6 @@
 ---
+title: "UART Baud Detector"
+status: draft
 tags: [tool, cheatsheet, reference, firmware, uart, baud]
 tool_name: "UART Baud Detector"
 category: "Protocol Analysis"

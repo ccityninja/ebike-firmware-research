@@ -1,9 +1,10 @@
 ---
+title: "CAN 2.0A/B Specification (ISO 11898)"
+status: reference
 tags: [standard, protocol, can, communication, data-link]
 protocol_name: "CAN 2.0A/B (ISO 11898)"
 layer: "data-link"
 date_created: "2026-11-28"
-status: deep-reference
 related:
   - "[[06-Docs/Standards/CAN FD Specification]]"
   - "[[06-Docs/Standards/ISO 11898]]"

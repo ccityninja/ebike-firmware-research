@@ -1,4 +1,6 @@
 ---
+title: "GD32F303 Pinout"
+status: draft
 tags: [hardware, mcu, gd32, swd, pinout]
 mcu: "GD32F303"
 core: "ARM Cortex-M4F"

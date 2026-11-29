@@ -1,4 +1,6 @@
 ---
+title: "Nordic nRF52 SWD Pinout"
+status: draft
 tags: [hardware, jtag, nordic, nrf52, swd]
 mcu_part: "nRF52 (nRF52832/52840)"
 package: "QFN48/aQFN73"

@@ -1,6 +1,13 @@
+---
+title: "Brose eBike Drive System — Firmware & Hardware Hacking Reference"
+status: reference
+tags: [analysis]
+vendor: Brose
+evidence: cited
+---
 # Brose eBike Drive System — Firmware & Hardware Hacking Reference
 
-> Authorized security research · Obsidian vault: `01-Research/eBike-Firmware/02-Analysis/Notes/`
+> Authorized security research · Obsidian vault: `ebike-firmware-research/02-Analysis/Notes/`
 > Companion document: [[02-Analysis/Notes/Bosch]]
 > Scope: Brose Drive S / Drive T / Drive C / Drive S-Mag, Specialized 1.x / 2.x / 3.1 and SL motors, and the Specialized TCU / MasterMind TCU.
 > **Headline result: Brose is the one major platform where a full drive-unit firmware dump has been publicly demonstrated and published.**

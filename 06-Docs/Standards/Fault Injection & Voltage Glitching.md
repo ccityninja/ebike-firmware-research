@@ -1,7 +1,8 @@
 ---
+title: "Fault Injection & Voltage Glitching"
+status: reference
 tags: [attack, fault-injection, glitching, voltage-glitch, emfi, rdp]
 date_created: "2026-11-28"
-status: deep-reference
 related:
   - "[[05-Tools/Workflows/Firmware Extraction]]"
   - "[[02-Analysis/Notes/Bosch]]"

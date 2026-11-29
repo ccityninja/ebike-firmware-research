@@ -1,4 +1,6 @@
 ---
+title: "Workflow — Firmware Extraction"
+status: draft
 tags: [workflow, firmware, extraction, dumping]
 date_created: "2026-11-28"
 related:

@@ -1,10 +1,11 @@
 ---
 title: VOTOL / SIAECOSYS (EM-50S, EM-50-4P, EM-150, EM-200) — PC Software, CAN Debug & Limits
+status: active-research
 vendor: SIAECOSYS (VOTOL brand), Wuxi
 mcu: STM32F1/F4 class (per board revision; not published)
 bus: UART debug port 9600 (non-CAN units) or 115200 (CAN units); CAN on CAN-capable variants
-status: active-research
 tags: [ebike, firmware, votol, siaecosys, em50, can]
+evidence: cited
 ---
 
 # 1. Overview & Ecosystem

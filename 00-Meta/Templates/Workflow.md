@@ -17,8 +17,8 @@ date_created: "{{date}}"
 
 ## Prerequisites Checklist
 
-- [ ] 
-- [ ] 
+- [ ]
+- [ ]
 
 ## Step-by-Step Procedure
 
@@ -54,8 +54,8 @@ date_created: "{{date}}"
 
 ## Related Notes
 
-- [[Tools/{{tool_name}}]]
-- [[Analysis/Notes/{{target}}]]
+- [[05-Tools/{{tool_name}}]]
+- [[02-Analysis/Notes/{{target}}]]
 
 ## Tags
 

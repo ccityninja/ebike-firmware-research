@@ -1,4 +1,6 @@
 ---
+title: "USB-CAN Adapter"
+status: draft
 tags: [tool, gadget, can, hardware]
 tool_name: "USB-CAN Adapter"
 category: "Protocol Analysis Hardware"

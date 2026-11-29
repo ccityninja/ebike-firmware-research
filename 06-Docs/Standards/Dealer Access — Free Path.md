@@ -1,8 +1,8 @@
 ---
 title: Dealer Access — Free Path ($0)
+status: reference
 tags: [dealer-access, free-tooling, bosch, brose, shimano, panasonic, unlock, cost-matrix]
 date_created: "2026-11-28"
-status: deep-reference
 related:
   - "[[06-Docs/Standards/Dealer Tool & Dongle Emulation]]"
   - "[[02-Analysis/Notes/Bosch]]"

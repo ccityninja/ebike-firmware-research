@@ -1,4 +1,6 @@
 ---
+title: "{{title}}"
+evidence: "unverified"
 tags: [template, firmware, analysis, embedded]
 firmware_target: ""
 vendor: ""
@@ -59,12 +61,12 @@ status: "recon"
 
 ## Tools Used
 
-- [[Tools/{{tool_name}}]]
+- [[05-Tools/{{tool_name}}]]
 
 ## References
 
-- [[Vendor/{{vendor}}]]
-- [[Community/{{forum_thread}}]]
+- [[02-Analysis/Notes/{{vendor}}]]
+- [[06-Docs/Community/{{forum_thread}}]]
 
 ## Tags
 

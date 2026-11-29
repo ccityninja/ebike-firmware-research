@@ -28,14 +28,14 @@ date_created: "{{date}}"
 
 ## Datasheet Links
 
-- [Official Datasheet]()
-- [Reference Manual]()
-- [Errata]()
+- [Official Datasheet]({{datasheet_url}})
+- [Reference Manual]({{reference_manual_url}})
+- [Errata]({{errata_url}})
 
 ## Related Notes
 
-- [[Hardware/MCU/{{mcu_part}}]]
-- [[Hardware/PCB/{{board_name}}]]
+- [[03-Hardware/MCU/{{mcu_part}}]]
+- [[03-Hardware/PCB/{{board_name}}]]
 
 ## Tags
 

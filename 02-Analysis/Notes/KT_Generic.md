@@ -1,10 +1,11 @@
 ---
 title: KT / Kunteng & Generic S06S/S12S Controllers — Firmware, UART Protocol & Derestriction
+status: active-research
 vendor: Kunteng (KT), BMSBattery S-series, generic clones
 mcu: STM8S105 (S06S/KT36) / STM8S207 (S12S, higher-end)
 bus: UART 9600 8N1 to LCD; P/C parameter block in EEPROM
-status: active-research
 tags: [ebike, firmware, kt, kunteng, stm8, osec, uart]
+evidence: cited
 ---
 
 # 1. Overview & Ecosystem
@@ -55,7 +56,7 @@ The important structural fact: **the controller and the display are two independ
 
 The KT display bus is 9600 8N1 TTL, 5 V, with fixed-length frames in both directions at ~10 Hz. Header in the display→controller direction begins `0x42 0x54 0x51 ...` ("BTQ"). Every frame ends in a byte-sum checksum. Frame layout (documented in the casainho KT-LCD3 OSF and stancecoke's OSEC `LCD` sources):
 
-### Controller → Display frame
+## Controller → Display frame
 
 | Byte | Meaning |
 |---|---|

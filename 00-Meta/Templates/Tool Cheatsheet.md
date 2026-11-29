@@ -11,8 +11,8 @@ date_created: "{{date}}"
 
 **Category:** {{category}} | **Platform:** {{platform}}
 **Install:** `{{install}}`
-**Repo:** 
-**Docs:** 
+**Repo:**
+**Docs:**
 
 ## Quick Reference
 
@@ -26,14 +26,12 @@ date_created: "{{date}}"
 
 ## Workflow Examples
 
-### Example 1: 
-
+### Example 1
 ```bash
 
 ```
 
-### Example 2: 
-
+### Example 2
 ```bash
 
 ```

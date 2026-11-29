@@ -1,4 +1,6 @@
 ---
+title: "BMS / SMBus Sniffing"
+status: draft
 tags: [tool, cheatsheet, reference, bms, i2c, smbus]
 tool_name: "BMS / SMBus Sniffing"
 category: "Protocol Analysis"

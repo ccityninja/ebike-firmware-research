@@ -1,9 +1,10 @@
 ---
+title: "SMBus 2.0 / 3.0 — the transport under SBS"
+status: reference
 tags: [standard, protocol, smbus, i2c, bms, transport]
 protocol_name: "SMBus 2.0/3.0"
 layer: "data-link + application"
 date_created: "2026-11-28"
-status: deep-reference
 related:
   - "[[06-Docs/Standards/Smart Battery System (SBS)]]"
   - "[[06-Docs/Standards/BMS Handshake Elimination]]"

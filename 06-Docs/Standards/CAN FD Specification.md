@@ -1,9 +1,10 @@
 ---
+title: "CAN FD Specification (ISO 11898-1:2015)"
+status: reference
 tags: [standard, protocol, can-fd, communication, bosch]
 protocol_name: "CAN FD (ISO 11898-1:2015)"
 layer: "data-link"
 date_created: "2026-11-28"
-status: deep-reference
 related:
   - "[[06-Docs/Standards/CAN 2.0A-B Specification]]"
   - "[[06-Docs/Standards/ISO 11898]]"

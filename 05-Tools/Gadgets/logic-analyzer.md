@@ -1,4 +1,6 @@
 ---
+title: "Logic Analyzer (sigrok / PulseView)"
+status: draft
 tags: [tool, gadget, logic-analyzer, protocol]
 tool_name: "Logic Analyzer (sigrok/PulseView)"
 category: "Protocol Analysis Hardware"

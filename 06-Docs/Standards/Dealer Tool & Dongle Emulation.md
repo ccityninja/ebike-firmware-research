@@ -1,7 +1,8 @@
 ---
+title: "Dealer Tool & Dongle Emulation"
+status: reference
 tags: [attack, dealer-tool, dongle, emulation, bosch, brose, auth]
 date_created: "2026-11-28"
-status: deep-reference
 related:
   - "[[02-Analysis/Notes/Bosch]]"
   - "[[02-Analysis/Notes/Brose]]"

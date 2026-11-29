@@ -17,6 +17,14 @@ from collections import Counter
 from pathlib import Path
 
 LINK_RE = re.compile(r"\[\[([^\]|#]+)(?:#[^\]|]+)?(?:\|[^\]]+)?\]\]")
+# Links shown as examples inside code are not vault links.
+CODE_FENCE_RE = re.compile(r"```.*?```", re.DOTALL)
+INLINE_CODE_RE = re.compile(r"`[^`\n]*`")
+IGNORED_DIRS = {".git", "node_modules", ".npmcache", ".venv", ".venv-tests", "__pycache__"}
+
+
+def strip_code(text: str) -> str:
+    return INLINE_CODE_RE.sub("", CODE_FENCE_RE.sub("", text))
 
 
 def index_vault(root: Path) -> tuple[set[str], set[str]]:
@@ -27,7 +35,7 @@ def index_vault(root: Path) -> tuple[set[str], set[str]]:
     """
     full, stems = set(), set()
     for path in root.rglob("*"):
-        if not path.is_file() or ".git" in path.parts:
+        if not path.is_file() or IGNORED_DIRS & set(path.parts):
             continue
         rel = path.relative_to(root).as_posix()
         full.add(rel)
@@ -56,9 +64,9 @@ def main() -> int:
     checked = skipped = 0
 
     for md in sorted(root.rglob("*.md")):
-        if ".git" in md.parts:
+        if IGNORED_DIRS & set(md.parts):
             continue
-        text = md.read_text(encoding="utf-8", errors="replace")
+        text = strip_code(md.read_text(encoding="utf-8", errors="replace"))
         for match in LINK_RE.finditer(text):
             target = match.group(1).strip()
             if target.startswith(("http://", "https://", "mailto:")):

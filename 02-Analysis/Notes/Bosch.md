@@ -1,6 +1,13 @@
+---
+title: "Bosch eBike Drive System — Firmware & Hardware Hacking Reference"
+status: reference
+tags: [analysis]
+vendor: Bosch
+evidence: cited
+---
 # Bosch eBike Drive System — Firmware & Hardware Hacking Reference
 
-> Authorized security research · Obsidian vault: `01-Research/eBike-Firmware/02-Analysis/Notes/`
+> Authorized security research · Obsidian vault: `ebike-firmware-research/02-Analysis/Notes/`
 > Companion document: [[02-Analysis/Notes/Brose]]
 > Scope: Bosch eBike System 2 (BES2, Gen 2/3/4) and the smart system (BES3, Gen 4-Smart/Gen 5), with emphasis on the **BMS/charger authentication handshake** and how to defeat it.
 

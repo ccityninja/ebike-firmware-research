@@ -1,4 +1,6 @@
 ---
+title: "Ghidra Config for eBike Firmware"
+status: draft
 tags: [tool, config, ghidra]
 architecture: "ARM Cortex-M (Thumb-2)"
 purpose: "Ghidra analyzer + data types for eBike firmware"

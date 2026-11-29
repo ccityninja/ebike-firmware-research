@@ -1,7 +1,8 @@
 ---
+title: "OTA Updates & Anti-Rollback"
+status: reference
 tags: [attack, ota, anti-rollback, downgrade, firmware-update, mitm]
 date_created: "2026-11-28"
-status: deep-reference
 related:
   - "[[06-Docs/Standards/Firmware Signing (TEA ECDSA)]]"
   - "[[06-Docs/Standards/UDS (ISO 14229)]]"

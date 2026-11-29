@@ -45,9 +45,27 @@ tests/       unit tests for the Python tools
 | [`find_ebike_functions.py`](05-Tools/Scripts/find_ebike_functions.py) | Ghidra Jython helper — locate limiter/throttle/PAS/BMS routines by string refs |
 | [`patch_binary.py`](05-Tools/Scripts/patch_binary.py) | Apply byte/instruction/checksum patches from a YAML spec, with verification |
 | [`check_wikilinks.py`](05-Tools/Scripts/check_wikilinks.py) | Validate every Obsidian wiki-style link in the vault |
+| [`check_frontmatter.py`](05-Tools/Scripts/check_frontmatter.py) | Enforce the frontmatter schema |
+| [`normalize_frontmatter.py`](05-Tools/Scripts/normalize_frontmatter.py) | Fill missing `title`/`status`/`tags`/`evidence`; safe to re-run |
+| [`build_evidence_matrix.py`](05-Tools/Scripts/build_evidence_matrix.py) | Generate [`02-Analysis/Evidence Matrix.md`](02-Analysis/Evidence%20Matrix.md) |
 
 `patch_binary.py` refuses to write output if any patch fails, if nothing was applied,
 or if `--verify` cannot replay the patches against the original buffer.
+
+## Research quality
+
+Every analysis note declares an evidence level — see [CONTRIBUTING](CONTRIBUTING.md):
+
+| Level | Meaning |
+| --- | --- |
+| `cited` | Claims trace to a linked primary source |
+| `hypothesis` | Core claim unverified, with a measurement procedure |
+| `unverified` | A lead, not a finding |
+
+[`02-Analysis/Evidence Matrix.md`](02-Analysis/Evidence%20Matrix.md) is generated from
+those declarations and shows each note's source count and length, so thin or
+unsourced notes are visible at a glance. [`06-Docs/Firmware Manifest.md`](06-Docs/Firmware%20Manifest.md)
+records the image hashes that the documented offsets depend on.
 
 ## Development
 
@@ -56,15 +74,19 @@ python -m venv .venv && . .venv/bin/activate
 pip install pytest pyyaml
 pytest tests/ -q
 python 05-Tools/Scripts/check_wikilinks.py
+python 05-Tools/Scripts/check_frontmatter.py
+python 05-Tools/Scripts/build_evidence_matrix.py --check
+npx --yes markdownlint-cli2 "**/*.md"
 ```
 
 Optional, for instruction patching and disassembly: `keystone-engine`, `capstone`, `crcmod`.
 
-CI runs the tests and the link check on every push and pull request.
+CI runs the tests, the link check, the frontmatter schema, the evidence-matrix freshness check, and Markdown lint on every push and pull request.
 
 ## Conventions
 
-- Every note carries YAML frontmatter (`title`, `vendor`, `mcu`, `bus`, `status`, `tags`).
+- Every note carries YAML frontmatter (`title`, `status`, `tags`; analysis notes also
+  `vendor` and `evidence`).
 - Claims are cited. Unproven offsets/keys are marked as hypotheses **with a measurement
   procedure**, never presented as fact.
 - New notes start from a template in `00-Meta/Templates/`.

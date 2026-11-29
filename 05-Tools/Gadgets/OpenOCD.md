@@ -1,4 +1,6 @@
 ---
+title: "OpenOCD"
+status: draft
 tags: [tool, cheatsheet, reference, debug, swd, jtag]
 tool_name: "OpenOCD"
 category: "Debugging / Flashing"
@@ -36,6 +38,8 @@ flash banks, GDB server with hardware breakpoints, and scripting.
 |------|-------------|
 | `-f interface/<cfg>.cfg` | Adapter config (stlink, jlink, cmsis-dap, etc.) |
 | `-f target/<cfg>.cfg` | Target chip config (stm32f1x, stm32f4x, nrf52, etc.) |
+
+Saved config in this vault: [[05-Tools/Configs/OpenOCD/stm32f1x_stlink.cfg]].
 | `-c "<command>"` | Run a command (repeatable) |
 | `-s <dir>` | Search dir for config scripts |
 | `-d0 .. -d3` | Debug verbosity (3 = chatty) |

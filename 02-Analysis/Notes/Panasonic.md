@@ -1,9 +1,10 @@
 ---
+title: "Panasonic GX / FIT — Firmware / Hardware / Bus Protocol Research"
+status: complete
 tags: [analysis, panasonic, gx0, gx-ultimate, gxm, powerplus, fit, fit-20, canopen, uart, challenge-response, hmac-sha1, battery-auth, bms, charger-handshake, speed-unlock, derestriction, rensesas, m37512]
 vendor: Panasonic
 system: GX0 / GX Ultimate / GX Power Plus / GXM (classic) + FIT 1.0 / FIT 2.0 (Biketec CANopen)
 date_created: "2026-11-28"
-status: research-complete
 confidence: mixed (OEM-documented where cited to Panasonic official manuals / CiA newsletter; battery challenge-response is community-reverse-engineered — see §7 sources)
 related:
   - "[[02-Analysis/Notes/Bafang]]"
@@ -12,6 +13,7 @@ related:
   - "[[00-Meta/MOCs/Patches]]"
   - "[[06-Docs/Standards/BMS Handshake Elimination]]"
   - "[[06-Docs/Standards/CAN FD Specification]]"
+evidence: cited
 ---
 
 # Panasonic GX / FIT — Firmware / Hardware / Bus Protocol Research

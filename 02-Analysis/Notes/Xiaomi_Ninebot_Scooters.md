@@ -1,10 +1,11 @@
 ---
 title: Xiaomi / Ninebot / Segway & Consumer Scooters — BLE CFW, TEA/ECDSA Signing & Rental Brain-Swap
+status: active-research
 vendor: Xiaomi (Mijia), Ninebot, Segway (one company), plus Razor/Gotrax/Hover-1 & EUCs
 mcu: STM32F103 / STM8L (DRV), STM32 (ESC/BLE), nRF52832 (BLE bridge)
 bus: UART (display↔DRV↔BMS, 115200 8N1), BLE (app↔scooter), SWD/SWIM (flash)
-status: active-research
 tags: [ebike, scooter, xiaomi, ninebot, segway, ble, firmware, tea, ecdsa, cfw]
+evidence: unverified
 ---
 
 # 1. Overview & Ecosystem

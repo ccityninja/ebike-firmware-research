@@ -1,10 +1,11 @@
 ---
 title: ASI / Accelerated Systems (BAC500, BAC800, BAC2000) — CANopen, BACDoor & Parameter Extraction
+status: active-research
 vendor: Accelerated Systems Inc. (ASI)
 mcu: Renesas / STM32 family (BAC series; varies by board)
 bus: CANopen (CiA 301/402-style), RS-232 config, analog throttle/brake
-status: active-research
 tags: [ebike, firmware, asi, bacdoor, canopen, foc]
+evidence: cited
 ---
 
 # 1. Overview & Ecosystem

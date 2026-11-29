@@ -1,7 +1,8 @@
 ---
+title: "BMS / Charger Handshake Elimination — Master Playbook"
+status: reference
 tags: [methodology, bms, handshake, bypass, third-party-battery, charger, spoof, emulator, can, smbus, uart, hmac, aes, drm]
 date_created: "2026-11-28"
-status: master-playbook
 related:
   - "[[02-Analysis/Notes/Bosch]]"
   - "[[02-Analysis/Notes/Shimano]]"

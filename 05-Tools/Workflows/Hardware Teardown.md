@@ -1,4 +1,6 @@
 ---
+title: "Workflow — Hardware Teardown"
+status: draft
 tags: [workflow, hardware, teardown]
 date_created: "2026-11-28"
 related:

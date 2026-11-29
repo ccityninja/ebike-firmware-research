@@ -1,9 +1,10 @@
 ---
+title: "BLE — Bluetooth Low Energy (Scooter App Channel)"
+status: reference
 tags: [standard, protocol, ble, scooter, xiaomi, ninebot]
 protocol_name: "BLE (Scooter App Channel)"
 layer: "application (GATT) + link layer"
 date_created: "2026-11-28"
-status: deep-reference
 related:
   - "[[02-Analysis/Notes/Xiaomi_Ninebot_Scooters]]"
   - "[[06-Docs/Standards/Firmware Signing (TEA ECDSA)]]"

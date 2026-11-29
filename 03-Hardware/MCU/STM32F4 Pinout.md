@@ -1,4 +1,6 @@
 ---
+title: "STM32F4 Pinout"
+status: draft
 tags: [hardware, mcu, stm32f4, swd, pinout]
 mcu: "STM32F4 (F405/F407/F411)"
 core: "ARM Cortex-M4F"

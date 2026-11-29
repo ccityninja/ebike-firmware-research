@@ -1,9 +1,10 @@
 ---
+title: "ISO 15765 — Diagnostics on CAN (DoCAN)"
+status: reference
 tags: [workflow, standard, iso, diagnostic, can, iso-tp, transport]
 protocol_name: "ISO 15765 (Diagnostics on CAN)"
 layer: "network + transport"
 date_created: "2026-11-28"
-status: deep-reference
 related:
   - "[[06-Docs/Standards/UDS (ISO 14229)]]"
   - "[[06-Docs/Standards/ISO 11898]]"
