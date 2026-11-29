@@ -5,3 +5,9 @@
 
 # Local scratch (none should be committed)
 *.log
+
+# Local tooling artefacts
+__pycache__/
+.pytest_cache/
+.venv*/
+.npmcache/

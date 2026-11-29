@@ -5,6 +5,7 @@ date_created: "2026-11-28"
 status: deep-reference
 related:
   - "[[06-Docs/Standards/Dealer Tool & Dongle Emulation]]"
+  - "[[06-Docs/Standards/Dealer Access — Parameter Surface]]"
   - "[[02-Analysis/Notes/Bosch]]"
   - "[[02-Analysis/Notes/Brose]]"
   - "[[02-Analysis/Notes/Shimano]]"
@@ -164,6 +165,7 @@ dealer path and never will at the software level.
 
 - [[Master Playbook]] §3 — the condensed version of this matrix
 - [[06-Docs/Standards/Dealer Tool & Dongle Emulation]] — the *emulate-the-dongle* alternative for Bosch/Shimano
+- [[06-Docs/Standards/Dealer Access — Parameter Surface]] — what the session can actually change (and what needs firmware)
 - [[06-Docs/Standards/Fault Injection & Voltage Glitching]] — when flash is RDP-locked and you must glitch
 - [[06-Docs/Standards/Side-Channel Power Analysis]] — recovering keys without a dump
 - [[02-Analysis/Notes/Bosch]] · [[02-Analysis/Notes/Brose]] · [[02-Analysis/Notes/Shimano]] · [[02-Analysis/Notes/Panasonic]]

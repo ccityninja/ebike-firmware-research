@@ -128,6 +128,11 @@ four different things across brands:
 > **The $0 version:** [[06-Docs/Standards/Dealer Access — Free Path]] — full
 > per-brand free routes (Brose ✅ / Panasonic ✅ / Shimano ⚠ / Bosch ❌) with the
 > open tool that replaces every paid dealer tool.
+>
+> **What access buys you:** [[06-Docs/Standards/Dealer Access — Parameter Surface]] —
+> the dealer session exposes speed/region/wheel/assist, but *not* battery or phase
+> current limits, which live in motor-control firmware. "More amps" is a
+> controller/firmware project, not a dealer-session one.
 
 ---
 

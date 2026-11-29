@@ -13,6 +13,7 @@ this MOC centralizes the *shared* standards and the cross-brand playbooks.
 
 - [[06-Docs/Standards/Dealer Tool & Dongle Emulation]] — emulate the dealer dongle (Bosch/Brose/Shimano)
 - [[06-Docs/Standards/Dealer Access — Free Path]] — **$0 dealer access matrix** (Brose ✅ / Panasonic ✅ / Shimano ⚠ / Bosch ❌)
+- [[06-Docs/Standards/Dealer Access — Parameter Surface]] — **what a dealer session can change**: speed/region/wheel ✅, current limits ❌ (firmware)
 - [[06-Docs/Standards/Fault Injection & Voltage Glitching]] — drop RDP with a glitch
 - [[06-Docs/Standards/Side-Channel Power Analysis]] — recover keys with SPA/DPA
 - [[06-Docs/Standards/OTA Updates & Anti-Rollback]] — version gate + downgrade race
