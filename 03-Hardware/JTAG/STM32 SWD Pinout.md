@@ -2,7 +2,7 @@
 tags: [hardware, jtag, swd, stm32, debug]
 mcu_part: "STM32 (all families)"
 package: "LQFP/QFN"
-date_created: "{{date}}"
+date_created: "2026-11-28"
 ---
 
 # STM32 SWD Pinout (Debug Interface)
@@ -45,13 +45,13 @@ GND            --------------  GND   (pin 4/6/8/10...)
 
 STM32 option bytes set **RDP level 1** to block SWD read. `st-info --probe` will show the
 chip ID but `st-flash read` fails/returns garbage. Unlock = mass erase (destroys
-firmware). See [[Tools/Gadgets/OpenOCD]] and [[Tools/Gadgets/ST-Link]].
+firmware). See [[05-Tools/Gadgets/OpenOCD]] and [[05-Tools/Gadgets/ST-Link]].
 
 ## Related Notes
 
-- [[Tools/Gadgets/ST-Link]]
-- [[Tools/Gadgets/OpenOCD]]
-- [[Hardware/MCU/STM32F103xB Pinout]]
+- [[05-Tools/Gadgets/ST-Link]]
+- [[05-Tools/Gadgets/OpenOCD]]
+- [[03-Hardware/MCU/STM32F103xB Pinout]]
 
 ## Tags
 

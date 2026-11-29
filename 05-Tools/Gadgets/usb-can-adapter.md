@@ -62,9 +62,9 @@ Pin 3  GND             ------  GND
 
 ## Related Notes
 
-- [[Tools/Scripts/can-sniffer]]
-- [[Standards/CAN 2.0A-B Specification]]
-- [[Standards/CAN FD Specification]]
+- [[05-Tools/Scripts/can-sniffer]]
+- [[06-Docs/Standards/CAN 2.0A-B Specification]]
+- [[06-Docs/Standards/CAN FD Specification]]
 
 ## Tags
 

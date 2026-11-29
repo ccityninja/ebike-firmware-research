@@ -156,9 +156,9 @@ Examples:
 
 ## Next Steps
 
-→ [[Workflows/Hardware Teardown]]
-→ [[Workflows/Firmware Extraction]]
-→ [[Workflows/Static Analysis]]
+→ [[05-Tools/Workflows/Hardware Teardown]]
+→ [[05-Tools/Workflows/Firmware Extraction]]
+→ [[05-Tools/Workflows/Static Analysis]]
 
 ## Tags
 

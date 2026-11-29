@@ -42,7 +42,7 @@ date_created: "{{date}}"
 
 ## Related Notes
 
-- [[MOCs/Tools Index]]
+- [[00-Meta/MOCs/Tools Index]]
 
 ## Tags
 

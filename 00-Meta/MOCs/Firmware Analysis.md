@@ -1,6 +1,6 @@
 ---
 tags: [moc, index, navigation]
-date_created: "{{date}}"
+date_created: "2026-11-28"
 ---
 
 # eBike Firmware Research — Firmware Analysis MOC
@@ -11,23 +11,23 @@ vendor's ecosystem under one roof.
 
 ## Consolidated Brand Notes
 
-- [[Analysis/Notes/Bafang]] — M400/M500/M600/M620, G310/G510, displays, UART+CAN split
-- [[Analysis/Notes/Bosch]] — Gen2/3/4 + Smart System, KIOX/Intuvia/Nyon/Purion
-- [[Analysis/Notes/Brose]] — Drive S/T/C (Specialized Levo/Kenevo/Tero)
-- [[Analysis/Notes/Shimano]] — STEPS E5000–E8000, EP8/EP600/EP801, Di2
-- [[Analysis/Notes/Yamaha]] — PWseries/PW-X/PW-ST/PW-CE
-- [[Analysis/Notes/TSDZ2]] — Tongsheng OSF + stock
-- [[Analysis/Notes/Ananda]] — M100/M125/M129, CAN ID map
-- [[Analysis/Notes/KT_Generic]] — KT/Kunteng S06S, STM8, 9600 UART
-- [[Analysis/Notes/VOTOL]] — EM-50/EM-100/EM-150
-- [[Analysis/Notes/ASI_Accel]] — BAC family, CANopen
-- [[Analysis/Notes/Kelly]] — KLS families, J1939
-- [[Analysis/Notes/Phaserunner]] — Grin/ASI lineage
-- [[Analysis/Notes/VESC_Based]] — open FOC, STM32F405
+- [[02-Analysis/Notes/Bafang]] — M400/M500/M600/M620, G310/G510, displays, UART+CAN split
+- [[02-Analysis/Notes/Bosch]] — Gen2/3/4 + Smart System, KIOX/Intuvia/Nyon/Purion
+- [[02-Analysis/Notes/Brose]] — Drive S/T/C (Specialized Levo/Kenevo/Tero)
+- [[02-Analysis/Notes/Shimano]] — STEPS E5000–E8000, EP8/EP600/EP801, Di2
+- [[02-Analysis/Notes/Yamaha]] — PWseries/PW-X/PW-ST/PW-CE
+- [[02-Analysis/Notes/TSDZ2]] — Tongsheng OSF + stock
+- [[02-Analysis/Notes/Ananda]] — M100/M125/M129, CAN ID map
+- [[02-Analysis/Notes/KT_Generic]] — KT/Kunteng S06S, STM8, 9600 UART
+- [[02-Analysis/Notes/VOTOL]] — EM-50/EM-100/EM-150
+- [[02-Analysis/Notes/ASI_Accel]] — BAC family, CANopen
+- [[02-Analysis/Notes/Kelly]] — KLS families, J1939
+- [[02-Analysis/Notes/Phaserunner]] — Grin/ASI lineage
+- [[02-Analysis/Notes/VESC_Based]] — open FOC, STM32F405
 
 ## Comparison
 
-- [[Analysis/Notes/00-Index]] — side-by-side comparison + cross-cutting findings
+- [[02-Analysis/Notes/00-Index]] — side-by-side comparison + cross-cutting findings
 
 ## Not yet researched
 
@@ -51,10 +51,10 @@ part number and extraction path:
 
 ## Related MOCs
 
-- [[MOCs/Tools Index]]
-- [[MOCs/Hardware]]
-- [[MOCs/Patches]]
-- [[MOCs/Standards]]
+- [[00-Meta/MOCs/Tools Index]]
+- [[00-Meta/MOCs/Hardware]]
+- [[00-Meta/MOCs/Patches]]
+- [[00-Meta/MOCs/Standards]]
 
 ## Tags
 

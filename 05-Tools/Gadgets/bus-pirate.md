@@ -69,9 +69,9 @@ GND  (black)  ---------------  GND
 
 ## Related Notes
 
-- [[MOCs/Tools Index]]
-- [[Tools/Scripts/bms-smbus-decoder]]
-- [[Tools/Gadgets/logic-analyzer]]
+- [[00-Meta/MOCs/Tools Index]]
+- [[05-Tools/Scripts/bms-smbus-decoder]]
+- [[05-Tools/Gadgets/logic-analyzer]]
 
 ## Tags
 

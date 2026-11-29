@@ -1,6 +1,6 @@
 ---
 tags: [moc, index, navigation]
-date_created: "{{date}}"
+date_created: "2026-11-28"
 ---
 
 # eBike Firmware Research — Master Index
@@ -9,8 +9,9 @@ Top-level navigation for the entire eBike firmware research vault.
 
 ## Quick Start
 
+- [[Master Playbook]] — **read this first**: kill-chain + per-brand unlock + dealer access + $0 tools
 - [[00-Meta/MOCs/Tools Index]] — all tools with cheatsheets
-- [[00-Meta/MOCs/Firmware Analysis]] — per-brand analysis notes
+- [[00-Meta/Templates/Firmware Analysis]] — per-brand analysis notes
 - [[00-Meta/MOCs/Hardware]] — PCB, MCU pinouts, datasheets, JTAG
 - [[00-Meta/MOCs/Patches]] — speed unlocks, BMS mods, custom firmware
 - [[00-Meta/MOCs/Standards]] — protocols, vendor docs, community resources
@@ -24,60 +25,60 @@ battery + charger support, install manual, tools, diagrams, references.
 
 | Brand | Note | Handshake difficulty |
 |-------|------|----------------------|
-| **Bafang** | [[Analysis/Notes/Bafang]] | ★★ (plaintext CAN, no crypto) |
-| **Bosch** | [[Analysis/Notes/Bosch]] | ★★★★ (challenge 0x72/0x73) |
-| **Brose** | [[Analysis/Notes/Brose]] | ★★★ (MC9S12XEQ512 unlocked) |
-| **Shimano** | [[Analysis/Notes/Shimano]] | ★★★★ (BPSK eTube, BMS validates motor) |
-| **Yamaha** | [[Analysis/Notes/Yamaha]] | ★★★ (solved — emulator works) |
-| **TSDZ2** | [[Analysis/Notes/TSDZ2]] | ★ (voltage-only) |
-| **Ananda** | [[Analysis/Notes/Ananda]] | ★★ (no OSS firmware path) |
-| **KT / Generic** | [[Analysis/Notes/KT_Generic]] | ★ (voltage-only) |
-| **VOTOL** | [[Analysis/Notes/VOTOL]] | ★★ (optional CAN BMS) |
-| **ASI / Accel** | [[Analysis/Notes/ASI_Accel]] | ★★ (optional CANopen BMS) |
-| **Kelly** | [[Analysis/Notes/Kelly]] | ★★ (J1939) |
-| **Phaserunner** | [[Analysis/Notes/Phaserunner]] | ★★ (two-layer limit) |
-| **VESC Based** | [[Analysis/Notes/VESC_Based]] | ★ (fully open) |
-| **Panasonic** | *(not yet researched — see [[MOCs/Firmware Analysis]])* | — |
+| **Bafang** | [[02-Analysis/Notes/Bafang]] | ★★ (plaintext CAN, no crypto) |
+| **Bosch** | [[02-Analysis/Notes/Bosch]] | ★★★★ (challenge 0x72/0x73) |
+| **Brose** | [[02-Analysis/Notes/Brose]] | ★★★ (MC9S12XEQ512 unlocked) |
+| **Shimano** | [[02-Analysis/Notes/Shimano]] | ★★★★ (BPSK eTube, BMS validates motor) |
+| **Yamaha** | [[02-Analysis/Notes/Yamaha]] | ★★★ (solved — emulator works) |
+| **TSDZ2** | [[02-Analysis/Notes/TSDZ2]] | ★ (voltage-only) |
+| **Ananda** | [[02-Analysis/Notes/Ananda]] | ★★ (no OSS firmware path) |
+| **KT / Generic** | [[02-Analysis/Notes/KT_Generic]] | ★ (voltage-only) |
+| **VOTOL** | [[02-Analysis/Notes/VOTOL]] | ★★ (optional CAN BMS) |
+| **ASI / Accel** | [[02-Analysis/Notes/ASI_Accel]] | ★★ (optional CANopen BMS) |
+| **Kelly** | [[02-Analysis/Notes/Kelly]] | ★★ (J1939) |
+| **Phaserunner** | [[02-Analysis/Notes/Phaserunner]] | ★★ (two-layer limit) |
+| **VESC Based** | [[02-Analysis/Notes/VESC_Based]] | ★ (fully open) |
+| **Panasonic** | *(not yet researched — see [[00-Meta/Templates/Firmware Analysis]])* | — |
 
-See the side-by-side comparison in [[Analysis/Notes/00-Index]].
+See the side-by-side comparison in [[02-Analysis/Notes/00-Index]].
 
 ## Workflow Entry Points
 
-- [[Workflows/Initial Target Recon]] — physical identification first
-- [[Workflows/Hardware Teardown]] — open the unit safely
-- [[Workflows/Firmware Extraction]] — dump firmware
-- [[Workflows/Static Analysis]] — Ghidra/IDA
-- [[Workflows/Dynamic Analysis]] — GDB/OpenOCD
+- [[05-Tools/Workflows/Initial Target Recon]] — physical identification first
+- [[05-Tools/Workflows/Hardware Teardown]] — open the unit safely
+- [[05-Tools/Workflows/Firmware Extraction]] — dump firmware
+- [[05-Tools/Workflows/Static Analysis]] — Ghidra/IDA
+- [[05-Tools/Workflows/Dynamic Analysis]] — GDB/OpenOCD
 
 ## The BMS / Charger Handshake (cross-cutting)
 
-- [[Standards/BMS Handshake Elimination]] — **master playbook** (spoof / bypass / replace-BMS)
-- [[Standards/Smart Battery System (SBS)]] — smart battery registers
-- [[Standards/SMBus 2.0-3.0]] — transport + PEC-8
-- [[Tools/Scripts/bms-smbus-decoder]] — sniff + spoof with Arduino/STM32
+- [[06-Docs/Standards/BMS Handshake Elimination]] — **master playbook** (spoof / bypass / replace-BMS)
+- [[06-Docs/Standards/Smart Battery System (SBS)]] — smart battery registers
+- [[06-Docs/Standards/SMBus 2.0-3.0]] — transport + PEC-8
+- [[05-Tools/Scripts/bms-smbus-decoder]] — sniff + spoof with Arduino/STM32
 
 ## Protocol Standards
 
-- [[Standards/CAN 2.0A-B Specification]]
-- [[Standards/CAN FD Specification]] (Bosch Smart System)
-- [[Standards/ISO 11898]]
-- [[Standards/UDS (ISO 14229)]] (seed/key flashing gate)
+- [[06-Docs/Standards/CAN 2.0A-B Specification]]
+- [[06-Docs/Standards/CAN FD Specification]] (Bosch Smart System)
+- [[06-Docs/Standards/ISO 11898]]
+- [[06-Docs/Standards/UDS (ISO 14229)]] (seed/key flashing gate)
 
 ## Tool Cheatsheets
 
-- [[Tools/Gadgets/ST-Link]] — SWD flashing
-- [[Tools/Gadgets/OpenOCD]] — debug + RDP unlock
-- [[Tools/Scripts/stm32-flasher]] — UART ROM bootloader
-- [[Tools/Scripts/binwalk-extractor]] — firmware extraction
-- [[Tools/Scripts/can-sniffer]] — SocketCAN + can-utils
-- [[Tools/Scripts/uart-baud-detector]] — find the baud rate
-- [[Tools/Gadgets/logic-analyzer]] — sigrok/PulseView
-- [[Tools/Gadgets/bus-pirate]] — I2C/SMBus/UART
-- [[Tools/Gadgets/usb-can-adapter]] — CANable/PCAN
+- [[05-Tools/Gadgets/ST-Link]] — SWD flashing
+- [[05-Tools/Gadgets/OpenOCD]] — debug + RDP unlock
+- [[05-Tools/Scripts/stm32-flasher]] — UART ROM bootloader
+- [[05-Tools/Scripts/binwalk-extractor]] — firmware extraction
+- [[05-Tools/Scripts/can-sniffer]] — SocketCAN + can-utils
+- [[05-Tools/Scripts/uart-baud-detector]] — find the baud rate
+- [[05-Tools/Gadgets/logic-analyzer]] — sigrok/PulseView
+- [[05-Tools/Gadgets/bus-pirate]] — I2C/SMBus/UART
+- [[05-Tools/Gadgets/usb-can-adapter]] — CANable/PCAN
 
 ## Community Resources
 
-- [[Community/Community Resources]] — forums, GitHub repos, researchers
+- [[06-Docs/Community/Community Resources]] — forums, GitHub repos, researchers
 
 ## Tags
 

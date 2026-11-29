@@ -1,6 +1,6 @@
 ---
 tags: [workflow, tsdz2, flashing, stlink, osf]
-date_created: "{{date}}"
+date_created: "2026-11-28"
 ---
 
 # Workflow — TSDZ2 Firmware Flash via ST-Link (OSF)
@@ -10,7 +10,7 @@ TSDZ2 motor controller using an ST-Link over the SWIM interface.
 
 ## What you need
 
-- **ST-Link/v2** (clone ~$5) or v3 — [[Tools/Gadgets/ST-Link]]
+- **ST-Link/v2** (clone ~$5) or v3 — [[05-Tools/Gadgets/ST-Link]]
 - **`stm8flash`** (or ST Visual Programmer on Windows)
 - OSF firmware + the OSEC config tool — from
   [OpenSource-EBike-firmware/TSDZ2-Smart-EBike](https://github.com/OpenSource-EBike-firmware/TSDZ2-Smart-EBike)
@@ -69,9 +69,9 @@ stm8flash -c stlinkv2 -p stm8s105c6 -w TSDZ2_OSF.hex
 
 ## Related
 
-- [[Analysis/Notes/TSDZ2]]
-- [[Tools/Gadgets/ST-Link]]
-- [[Workflows/Firmware Extraction]]
+- [[02-Analysis/Notes/TSDZ2]]
+- [[05-Tools/Gadgets/ST-Link]]
+- [[05-Tools/Workflows/Firmware Extraction]]
 
 ## Tags
 

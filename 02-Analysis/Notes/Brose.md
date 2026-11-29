@@ -1,7 +1,7 @@
 # Brose eBike Drive System — Firmware & Hardware Hacking Reference
 
 > Authorized security research · Obsidian vault: `01-Research/eBike-Firmware/02-Analysis/Notes/`
-> Companion document: [[Bosch]]
+> Companion document: [[02-Analysis/Notes/Bosch]]
 > Scope: Brose Drive S / Drive T / Drive C / Drive S-Mag, Specialized 1.x / 2.x / 3.1 and SL motors, and the Specialized TCU / MasterMind TCU.
 > **Headline result: Brose is the one major platform where a full drive-unit firmware dump has been publicly demonstrated and published.**
 
@@ -563,7 +563,7 @@ Rules:
 
 #### Route B — BMS emulation (research-grade)
 
-The shape is the same as Bosch (`[[Bosch]]` §10.3) but **harder**, because there is no public frame-ID map for the Brose auth exchange:
+The shape is the same as Bosch (`[[02-Analysis/Notes/Bosch]]` §10.3) but **harder**, because there is no public frame-ID map for the Brose auth exchange:
 
 ```
 1. Capture. 250k Extended CAN, log a full boot:
@@ -609,7 +609,7 @@ On Specialized, a pack bound to another account or a locked mode can present as 
 | Partial (80%) charge for longevity | ✅ With a programmable charger | Satiator profiles / bench PSU |
 | 6A vs 4A OEM chargers | BMS-managed | Pack manages taper — bigger charger ≠ proportionally faster |
 
-**Cross-check with Bosch:** the *same* 5 V-signal-pin principle is what the Grin adapter description implies for "other factory ebikes" — but on Bosch the charge dock is explicitly **BMS-gated at 0 V until handshake** (OpenBattery), so Bosch needs the equivalent assertion on its own ID pin. See `[[Bosch]]` §10.4.
+**Cross-check with Bosch:** the *same* 5 V-signal-pin principle is what the Grin adapter description implies for "other factory ebikes" — but on Bosch the charge dock is explicitly **BMS-gated at 0 V until handshake** (OpenBattery), so Bosch needs the equivalent assertion on its own ID pin. See `[[02-Analysis/Notes/Bosch]]` §10.4.
 
 ---
 
@@ -836,4 +836,4 @@ Source: https://www.mountaintuning.com/pages/mtt-specb-tuning-sensor-for-special
 20. SpeedFun — Furious Evo Easy for Levo/Kenevo/Tero/Como/Vado — https://www.speedfun.bike/en/prodotto/speedfun-furious-evo-easy-for-specialized-turbo-levo-kenevo-tero-como-and-vado/
 21. Sepp62/LevoEsp32Ble — BLE field definitions — https://github.com/Sepp62/LevoEsp32Ble
 22. JamieMagee/specialized-turbo — first BLE experiments — https://github.com/JamieMagee/specialized-turbo
-23. Bosch companion — `[[Bosch]]` §10.3/§10.4 (challenge-response, 591/530, BMS-gated dock) — https://open-battery.org/docs/bosch/smart-system/authentication/
+23. Bosch companion — `[[02-Analysis/Notes/Bosch]]` §10.3/§10.4 (challenge-response, 591/530, BMS-gated dock) — https://open-battery.org/docs/bosch/smart-system/authentication/

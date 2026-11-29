@@ -1,6 +1,6 @@
 ---
 tags: [community, forums, github, resources, reference]
-date_created: "{{date}}"
+date_created: "2026-11-28"
 ---
 
 # Community Resources Index
@@ -55,12 +55,28 @@ firmware hacking. These are the primary sources for protocol docs, firmware, and
 | **Daly BMS** | https://www.dalybms.com/ | generic no-handshake BMS |
 | **JBD / Overkill Solar BMS** | https://overkillsolar.com/ | open-config BMS |
 
+## Toolchains (per target)
+
+| Target | Compiler | IDE | Debug |
+|--------|----------|-----|-------|
+| STM32 (Cortex-M) | arm-none-eabi-gcc | VS Code + Cortex-Debug / STM32CubeIDE | ST-Link, J-Link, Black Magic Probe |
+| Infineon XMC | arm-none-eabi-gcc / DAVE | DAVE IDE / VS Code | J-Link, BMP |
+| ESP32 (segMod MITM) | xtensa-esp32-elf-gcc | ESP-IDF / VS Code | ESP-Prog, JTAG |
+| TriCore (Bosch Gen4) | HighTec / TASKING | Aurora / VS Code | Lauterbach, iSYSTEM |
+
+## Legal notes (context only — this vault is research)
+
+- **EU:** 25 km/h pedelec limit (EN 15194); modifying may reclassify as moped (insurance/license/helmet).
+- **US:** Class 1/2/3 definitions vary by state; 32 km/h (20 mph) typical.
+- **Warranty:** firmware modification voids it.
+- **Liability:** you own the risk — test safely, wear a helmet.
+
 ## Related Notes
 
-- [[MOCs/Standards]]
-- [[Analysis/Notes/Bafang]]
-- [[Analysis/Notes/Bosch]]
-- [[Analysis/Notes/TSDZ2]]
+- [[00-Meta/MOCs/Standards]]
+- [[02-Analysis/Notes/Bafang]]
+- [[02-Analysis/Notes/Bosch]]
+- [[02-Analysis/Notes/TSDZ2]]
 
 ## Tags
 

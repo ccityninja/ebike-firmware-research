@@ -85,9 +85,9 @@ arm-none-eabi-gdb firmware.elf
 
 ## Related Notes
 
-- [[MOCs/Tools Index]]
-- [[Tools/Gadgets/ST-Link]]
-- [[Hardware/JTAG/STM32 SWD Pinout]]
+- [[00-Meta/MOCs/Tools Index]]
+- [[05-Tools/Gadgets/ST-Link]]
+- [[03-Hardware/JTAG/STM32 SWD Pinout]]
 
 ## Tags
 

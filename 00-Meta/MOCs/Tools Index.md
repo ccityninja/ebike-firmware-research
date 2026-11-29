@@ -1,6 +1,6 @@
 ---
 tags: [moc, index, navigation]
-date_created: "{{date}}"
+date_created: "2026-11-28"
 ---
 
 # eBike Firmware Research — Tools Index
@@ -10,22 +10,22 @@ quick-reference commands, wiring, and worked examples.
 
 ## Flashing / Programming
 
-- [[Tools/Gadgets/ST-Link]] — SWD programmer (`st-flash`), RDP notes
-- [[Tools/Gadgets/OpenOCD]] — debug + RDP unlock + GDB server
-- [[Tools/Scripts/stm32-flasher]] — STM32 ROM UART bootloader (BOOT0)
+- [[05-Tools/Gadgets/ST-Link]] — SWD programmer (`st-flash`), RDP notes
+- [[05-Tools/Gadgets/OpenOCD]] — debug + RDP unlock + GDB server
+- [[05-Tools/Scripts/stm32-flasher]] — STM32 ROM UART bootloader (BOOT0)
 
 ## Firmware Extraction / Analysis
 
-- [[Tools/Scripts/binwalk-extractor]] — carve embedded files, entropy analysis
+- [[05-Tools/Scripts/binwalk-extractor]] — carve embedded files, entropy analysis
 
 ## Protocol Analysis
 
-- [[Tools/Scripts/can-sniffer]] — SocketCAN + can-utils (`candump`/`cansend`)
-- [[Tools/Scripts/bms-smbus-decoder]] — SBS registers, PEC-8, Arduino spoof sketch
-- [[Tools/Scripts/uart-baud-detector]] — identify the baud rate
-- [[Tools/Gadgets/logic-analyzer]] — sigrok/PulseView capture + decode
-- [[Tools/Gadgets/bus-pirate]] — I2C/SMBus/UART probe
-- [[Tools/Gadgets/usb-can-adapter]] — CANable/PCAN hardware
+- [[05-Tools/Scripts/can-sniffer]] — SocketCAN + can-utils (`candump`/`cansend`)
+- [[05-Tools/Scripts/bms-smbus-decoder]] — SBS registers, PEC-8, Arduino spoof sketch
+- [[05-Tools/Scripts/uart-baud-detector]] — identify the baud rate
+- [[05-Tools/Gadgets/logic-analyzer]] — sigrok/PulseView capture + decode
+- [[05-Tools/Gadgets/bus-pirate]] — I2C/SMBus/UART probe
+- [[05-Tools/Gadgets/usb-can-adapter]] — CANable/PCAN hardware
 
 ## Not yet written (add as needed, use [[00-Meta/Templates/Tool Cheatsheet|Tool Cheatsheet template]])
 
@@ -35,10 +35,10 @@ quick-reference commands, wiring, and worked examples.
 
 ## Related MOCs
 
-- [[MOCs/Firmware Analysis]]
-- [[MOCs/Hardware]]
-- [[MOCs/Patches]]
-- [[MOCs/Standards]]
+- [[00-Meta/Templates/Firmware Analysis]]
+- [[00-Meta/MOCs/Hardware]]
+- [[00-Meta/MOCs/Patches]]
+- [[00-Meta/MOCs/Standards]]
 
 ## Tags
 

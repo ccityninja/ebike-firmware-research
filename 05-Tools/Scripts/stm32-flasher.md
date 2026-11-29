@@ -80,9 +80,9 @@ stm32flash -w osf.bin -S 0x08000000 -v -g 0x08000000 /dev/ttyUSB0
 
 ## Related Notes
 
-- [[Tools/Gadgets/ST-Link]]
-- [[Tools/Gadgets/OpenOCD]]
-- [[Hardware/MCU/STM32F103xB Pinout]]
+- [[05-Tools/Gadgets/ST-Link]]
+- [[05-Tools/Gadgets/OpenOCD]]
+- [[03-Hardware/MCU/STM32F103xB Pinout]]
 
 ## Tags
 

@@ -2,7 +2,7 @@
 tags: [hardware, mcu, stm32, pinout, datasheet]
 mcu_part: "STM32F103xB (Medium-density)"
 package: "LQFP48/64/100"
-date_created: "{{date}}"
+date_created: "2026-11-28"
 ---
 
 # STM32F103xB Pinout (Medium-density)
@@ -48,8 +48,8 @@ the primary source for pin mapping during PCB RE.
 
 ## Related Notes
 
-- [[Hardware/JTAG/STM32 SWD Pinout]]
-- [[Tools/Gadgets/ST-Link]]
+- [[03-Hardware/JTAG/STM32 SWD Pinout]]
+- [[05-Tools/Gadgets/ST-Link]]
 
 ## Tags
 

@@ -102,10 +102,10 @@ done
 
 ## Related Notes
 
-- [[MOCs/Tools Index]]
-- [[Standards/CAN 2.0A-B Specification]]
-- [[Standards/CAN FD Specification]]
-- [[Tools/Gadgets/usb-can-adapter]]
+- [[00-Meta/MOCs/Tools Index]]
+- [[06-Docs/Standards/CAN 2.0A-B Specification]]
+- [[06-Docs/Standards/CAN FD Specification]]
+- [[05-Tools/Gadgets/usb-can-adapter]]
 
 ## Tags
 

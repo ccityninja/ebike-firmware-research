@@ -103,14 +103,18 @@ openocd -f interface/stlink.cfg -f target/stm32f1x.cfg \
 - **3.3V only.** Do not feed 5V. If target is self-powered, leave the 3V3 line floating.
 - **Clone reliability:** genuine ST-Link/v2 is more reliable at high SWD speeds; set
   `adapter speed 480` kHz in OpenOCD for flaky clones.
+- **SWIM (STM8) — genuine only:** the genuine ST-Link/V2 supports STM8 **SWIM** (for
+  TSDZ2/KT's STM8S105/208 via `stm8flash`), but **most clones do not wire the SWIM pin**.
+  If `stm8flash -c stlinkv2` fails to see an STM8 target, it's almost always a clone
+  without SWIM. Use a genuine ST-Link/V2 (or a dedicated STM8 SWIM programmer) for STM8 work.
 - **Boot0 pin:** to enter the STM32 ROM bootloader (UART/USB DFU) hold BOOT0 high on reset;
   useful when SWD is disabled.
 
 ## Related Notes
 
-- [[MOCs/Tools Index]]
-- [[Workflows/TSDZ2 Firmware Flash via STLINK]]
-- [[Hardware/JTAG/STM32 SWD Pinout]]
+- [[00-Meta/MOCs/Tools Index]]
+- [[05-Tools/Workflows/TSDZ2 Firmware Flash via STLINK]]
+- [[03-Hardware/JTAG/STM32 SWD Pinout]]
 
 ## Tags
 

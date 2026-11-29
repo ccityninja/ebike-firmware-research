@@ -71,9 +71,9 @@ sigrok-cli -i bms.sr -P i2c -A i2c
 
 ## Related Notes
 
-- [[MOCs/Tools Index]]
-- [[Tools/Scripts/bms-smbus-decoder]]
-- [[Tools/Gadgets/bus-pirate]]
+- [[00-Meta/MOCs/Tools Index]]
+- [[05-Tools/Scripts/bms-smbus-decoder]]
+- [[05-Tools/Gadgets/bus-pirate]]
 
 ## Tags
 

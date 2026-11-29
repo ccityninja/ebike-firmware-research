@@ -83,8 +83,8 @@ grep -iE "speed|limit|kmh|bms|uart|can|pass|key|unlock" strings.txt
 
 ## Related Notes
 
-- [[MOCs/Tools Index]]
-- [[Workflows/Firmware Extraction]]
+- [[00-Meta/MOCs/Tools Index]]
+- [[05-Tools/Workflows/Firmware Extraction]]
 
 ## Tags
 

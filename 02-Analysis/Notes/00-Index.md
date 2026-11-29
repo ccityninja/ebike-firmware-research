@@ -8,14 +8,14 @@ tags: [ebike, firmware, index, moc]
 
 | Note | Vendor | MCU | Bus | Firmware status | Derestriction difficulty |
 |---|---|---|---|---|---|
-| [[TSDZ2]] | Tongsheng | STM8S105 | UART 9600 | **Open source (OSF, frozen)** | Trivial (byte / OSF) |
-| [[KT_Generic]] | Kunteng / S06S / S12S | STM8S105 / S207 | UART 9600 | **Open source (OSEC)** | Easy (P/C params, frame spoof) |
-| [[VESC_Based]] | Vedder / Trampa / clones | STM32F405 | USB / UART / CAN 500k | **Open source (GPL-3.0) + tool** | None exists (config field) |
-| [[Phaserunner]] | Grin (ASI lineage) | ASI proprietary | CAN + serial | Closed; Suite config | Medium (two layers: CA3 + controller) |
-| [[ASI_Accel]] | Accelerated Systems | ASI proprietary | CANopen + RS-232 | Closed; BACDoor config | Medium (CANopen SDO can bypass lock) |
-| [[Kelly]] | Kelly Controls | proprietary 32-bit | RS-232 + J1939 CAN | Closed; config only | Easy (3 params), hardware-bound |
-| [[VOTOL]] | SIAECOSYS | STM32-class | TTL serial 9600/115200 + CAN | Closed; PC software | Easy (flux weakening = real ceiling move) |
-| [[Ananda]] | Ananda Drive | STM32F103 (inferred) | CAN (J1939-framed) | **None — no OSS, no flash path** | Hypothesis only |
+| [[02-Analysis/Notes/TSDZ2]] | Tongsheng | STM8S105 | UART 9600 | **Open source (OSF, frozen)** | Trivial (byte / OSF) |
+| [[02-Analysis/Notes/KT_Generic]] | Kunteng / S06S / S12S | STM8S105 / S207 | UART 9600 | **Open source (OSEC)** | Easy (P/C params, frame spoof) |
+| [[02-Analysis/Notes/VESC_Based]] | Vedder / Trampa / clones | STM32F405 | USB / UART / CAN 500k | **Open source (GPL-3.0) + tool** | None exists (config field) |
+| [[02-Analysis/Notes/Phaserunner]] | Grin (ASI lineage) | ASI proprietary | CAN + serial | Closed; Suite config | Medium (two layers: CA3 + controller) |
+| [[02-Analysis/Notes/ASI_Accel]] | Accelerated Systems | ASI proprietary | CANopen + RS-232 | Closed; BACDoor config | Medium (CANopen SDO can bypass lock) |
+| [[02-Analysis/Notes/Kelly]] | Kelly Controls | proprietary 32-bit | RS-232 + J1939 CAN | Closed; config only | Easy (3 params), hardware-bound |
+| [[02-Analysis/Notes/VOTOL]] | SIAECOSYS | STM32-class | TTL serial 9600/115200 + CAN | Closed; PC software | Easy (flux weakening = real ceiling move) |
+| [[02-Analysis/Notes/Ananda]] | Ananda Drive | STM32F103 (inferred) | CAN (J1939-framed) | **None — no OSS, no flash path** | Hypothesis only |
 
 # The one comparison that matters
 

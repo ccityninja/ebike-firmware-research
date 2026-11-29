@@ -1,5 +1,5 @@
 ---
-title: VESC — Fully Open Motor Controller: Firmware, CAN Bus, Tooling & Configuration
+title: "VESC — Fully Open Motor Controller: Firmware, CAN Bus, Tooling & Configuration"
 vendor: Benjamin Vedder / Trampa / community
 mcu: STM32F4 (F405/F407), some STM32F3, STM32G4 in HW75x
 bus: USB (CDC-ACM), UART (packet protocol), CAN 2.0B 500k, Bluetooth LE

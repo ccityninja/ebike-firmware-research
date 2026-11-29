@@ -59,9 +59,9 @@ for baud in [1200, 2400, 4800, 9600, 19200, 38400, 57600, 115200]:
 
 ## Related Notes
 
-- [[Tools/Gadgets/logic-analyzer]]
-- [[Tools/Scripts/can-sniffer]]
-- [[Analysis/Notes/TSDZ2]]
+- [[05-Tools/Gadgets/logic-analyzer]]
+- [[05-Tools/Scripts/can-sniffer]]
+- [[02-Analysis/Notes/TSDZ2]]
 
 ## Tags
 

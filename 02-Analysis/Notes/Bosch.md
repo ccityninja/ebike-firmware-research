@@ -1,7 +1,7 @@
 # Bosch eBike Drive System — Firmware & Hardware Hacking Reference
 
 > Authorized security research · Obsidian vault: `01-Research/eBike-Firmware/02-Analysis/Notes/`
-> Companion document: [[Brose]]
+> Companion document: [[02-Analysis/Notes/Brose]]
 > Scope: Bosch eBike System 2 (BES2, Gen 2/3/4) and the smart system (BES3, Gen 4-Smart/Gen 5), with emphasis on the **BMS/charger authentication handshake** and how to defeat it.
 
 ---
@@ -110,7 +110,8 @@ Nodes and their roles (BES3, per OpenBattery component enumeration): drive unit,
 
 Bosch does not publish a protocol document. What is known from captures:
 
-- **Standard 11-bit arbitration IDs.** The handshake uses **0x72/0x73** (bike → battery, the *challenge*) and **0x80/0x81** (battery → bike, the *answer*).
+- Standard 11-bit arbitration IDs. The handshake uses **0x72/0x73** (bike → battery, the *challenge*) and **0x80/0x81** (battery → bike, the *answer*). This is **authentication, not encryption** — status/telemetry frames flow plaintext; only the answer is gated.
+- There is a **second, independent auth door**: the BES2 BMS also speaks **UDS over CAN** (dealer-tool path) with SecurityAccess `0x27` — `27 11` returns a 16-byte seed, `27 12` key is **uncracked**. Fault codes (0x19) read free after `10 03`; charge-cycles/Ah/min-max-temp are locked (`NRC 0x33`). See [[02-Analysis/Notes/Bosch CAN Bitrate UDS]].
 - The challenge and answer are each **two CAN frames**; content of 0x72 predicts 0x73, and 0x80 predicts 0x81.
 - The drive unit **re-confirms authentication roughly every 250 ms**. Miss it and it cuts assist.
 - Non-authenticating pack ⇒ **fault 591 "Authentication error"**; Bosch remedy verbatim: *"Switch off the eBike, remove the eBike battery and reinsert the eBike battery. Restart the system."*
@@ -153,7 +154,7 @@ https://github.com/P6g9YHK6/Bosch-Battery-Can-Bus
 Linux socketcan quickstart:
 
 ```bash
-sudo ip link set can0 up type can bitrate 250000      # Bosch eBike Bus runs 250 kbit/s class
+sudo ip link set can0 up type can bitrate 500000      # BES2 PowerPack/BDU365 = 500 kbit/s; Classic Line Gen1 = 125 kbit/s; BES3 = CAN FD 500k+2M
 candump -tz can0 | tee bosch_bus.log
 # filter just the auth dance:
 candump can0,072:7FF,073:7FF,080:7FF,081:7FF
@@ -228,7 +229,7 @@ Bosch does not disclose the drive-unit MCU. Reasoned inference from teardowns of
 
 OpenBattery is explicit about this blind spot: *"Bosch describes the BMS, fuse, isolation, venting, and sealing only at a high level, and names no BMS IC vendors…"* — https://open-battery.org/docs/bosch/smart-system/architecture
 
-> **Do not over-read this section.** Unlike the Specialized/Brose TCU (a confirmed **STM32F105** with a published RDP bypass, see [[Brose]]), no Bosch MCU part number has been published. Any claim of a specific Bosch MCU is speculation until someone produces a die photo or a UART/JTAG dump.
+> **Do not over-read this section.** Unlike the Specialized/Brose TCU (a confirmed **STM32F105** with a published RDP bypass, see [[02-Analysis/Notes/Brose]]), no Bosch **drive unit** MCU part number has been published. The **display head unit (Kiox)** MCU *is* documented from a teardown: **STM32F469IIH6** (+ W25M512JV flash, W9864G6KH SDRAM) — see [[02-Analysis/Notes/Bosch BES3 Transport Surface]]. Any claim of a specific Bosch *drive unit* MCU is speculation until someone produces a die photo or a UART/JTAG dump.
 
 ---
 

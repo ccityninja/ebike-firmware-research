@@ -6,8 +6,8 @@ date_created: "2026-11-28"
 status: research-complete
 confidence: mixed (OEM-documented where cited to si.shimano.com; community-sourced where cited to forum/RE repos)
 related:
-  - "[[Yamaha]]"
-  - "[[00-Meta/MOCs/Firmware Analysis]]"
+  - "[[02-Analysis/Notes/Yamaha]]"
+  - "[[00-Meta/Templates/Firmware Analysis]]"
   - "[[00-Meta/MOCs/Patches]]"
   - "[[00-Meta/MOCs/Tools Index]]"
 ---
@@ -584,7 +584,7 @@ So a charger that "blinks an error" on a dead pack is, at the wire level, receiv
 > **"No: a tool can enable charge/discharge on a loose battery, but cannot run a Shimano motor without an original battery and cannot enable custom batteries on Shimano bikes."**
 > — open-battery.org, on whether the architecture is open
 
-This is the crucial asymmetry versus Yamaha (see [[Yamaha]] §10):
+This is the crucial asymmetry versus Yamaha (see [[02-Analysis/Notes/Yamaha]] §10):
 
 - **You CAN**: wake a loose pack, enable its charge and discharge FETs, charge it off a bench supply/Pi, discharge it into a load. `gregyedlik/BT-E60xx` does exactly this.
 - **You CANNOT (1st gen)**: run a Shimano *motor* off a custom battery. The motor side, not the battery side, is the wall — the battery only validates the charger/motor, but the *motor* also requires an authentic battery. The emulator would have to sit on the **battery side pretending to be the pack**, and no public tool does the full motor-side impersonation.
@@ -998,4 +998,4 @@ Hardware: 3D-printable EP8 battery connector + 2x USB-CAN adapters + Wago splice
 
 ---
 
-*See companion note: [[Yamaha]] — same structure, and the Yamaha side has the *complete* 19-byte battery frame and a working open-hardware emulator, which is where the most directly reusable handshake-elimination code lives.*
+*See companion note: [[02-Analysis/Notes/Yamaha]] — same structure, and the Yamaha side has the *complete* 19-byte battery frame and a working open-hardware emulator, which is where the most directly reusable handshake-elimination code lives.*

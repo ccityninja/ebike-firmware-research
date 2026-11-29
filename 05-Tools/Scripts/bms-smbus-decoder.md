@@ -111,11 +111,11 @@ void loop() {}
 
 ## Related Notes
 
-- [[MOCs/Tools Index]]
-- [[Standards/Smart Battery System (SBS)]]
-- [[Standards/BMS Handshake Elimination]]
-- [[Tools/Scripts/bms-smbus-decoder]]
-- [[Workflows/BMS Protocol Reverse Engineering]]
+- [[00-Meta/MOCs/Tools Index]]
+- [[06-Docs/Standards/Smart Battery System (SBS)]]
+- [[06-Docs/Standards/BMS Handshake Elimination]]
+- [[05-Tools/Scripts/bms-smbus-decoder]]
+- [[05-Tools/Workflows/BMS Protocol Reverse Engineering]]
 
 ## Tags
 

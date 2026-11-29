@@ -2,7 +2,7 @@
 tags: [hardware, jtag, nordic, nrf52, swd]
 mcu_part: "nRF52 (nRF52832/52840)"
 package: "QFN48/aQFN73"
-date_created: "{{date}}"
+date_created: "2026-11-28"
 ---
 
 # Nordic nRF52 SWD Pinout
@@ -40,8 +40,8 @@ STM32/Infineon/Renesas).
 
 ## Related Notes
 
-- [[Hardware/JTAG/STM32 SWD Pinout]]
-- [[Tools/Gadgets/OpenOCD]]
+- [[03-Hardware/JTAG/STM32 SWD Pinout]]
+- [[05-Tools/Gadgets/OpenOCD]]
 
 ## Tags
 

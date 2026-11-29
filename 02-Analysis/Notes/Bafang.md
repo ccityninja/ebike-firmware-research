@@ -7,7 +7,7 @@ status: working-reference
 author: research-subagent (authorized embedded security research)
 created: 2026-11-28
 tags: [bafang, ebike, firmware, CAN, UART, STC15, GD32F303, STM32, BMS, derestriction, SWD, BESST]
-related: ["[[../../00-Meta/MOCs/Master Index]]", "[[Bosch]]", "[[TSDZ2]]"]
+related: ["[[00-Meta/MOCs/Master Index]]", "[[02-Analysis/Notes/Bosch]]", "[[02-Analysis/Notes/TSDZ2]]"]
 ---
 
 # Bafang — Firmware, Bus Protocol, Hardware & Handshake Bypass

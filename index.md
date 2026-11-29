@@ -15,6 +15,7 @@ BMS handshake elimination, and full install/flash guides across 14 vendor ecosys
 
 ## Start here
 
+- [[Master Playbook]] — **the single entry point**: kill-chain, per-brand unlock tree, dealer-access matrix, $0 toolchain
 - [[00-Meta/MOCs/Master Index]] — full navigation map of the vault
 - [[02-Analysis/Notes/00-Index]] — side-by-side comparison of all 14 brands + cross-cutting findings
 
@@ -45,7 +46,7 @@ BMS handshake elimination, and full install/flash guides across 14 vendor ecosys
 ## Tooling
 
 - [[00-Meta/MOCs/Tools Index]] — every tool cheatsheet
-- [[00-Meta/MOCs/Firmware Analysis]] — brand-by-brand MCU map
+- [[00-Meta/Templates/Firmware Analysis]] — brand-by-brand MCU map
 - [[00-Meta/MOCs/Hardware]] — JTAG/SWD pinouts + debug interfaces
 - [[00-Meta/MOCs/Patches]] — speed unlocks + BMS mods index
 

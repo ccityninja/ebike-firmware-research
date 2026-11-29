@@ -6,8 +6,8 @@ date_created: "2026-11-28"
 status: research-complete
 confidence: mixed (OEM-documented where cited to yamaha-motor / dealer manuals; community-sourced where cited to RECESSIM, pedelecforum, GitHub)
 related:
-  - "[[Shimano]]"
-  - "[[00-Meta/MOCs/Firmware Analysis]]"
+  - "[[02-Analysis/Notes/Shimano]]"
+  - "[[00-Meta/Templates/Firmware Analysis]]"
   - "[[00-Meta/MOCs/Patches]]"
   - "[[00-Meta/MOCs/Tools Index]]"
 ---
@@ -826,4 +826,4 @@ See §10.5. Summary: pack B+/B− straight through, DATA from dongle to motor, e
 
 ---
 
-*See companion note: [[Shimano]] — same structure. The contrast in §10.6 (which side validates) is the most important cross-document finding: Yamaha's legacy link is the open reference design for handshake elimination, Shimano's is a closed wall.*
+*See companion note: [[02-Analysis/Notes/Shimano]] — same structure. The contrast in §10.6 (which side validates) is the most important cross-document finding: Yamaha's legacy link is the open reference design for handshake elimination, Shimano's is a closed wall.*
