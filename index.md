@@ -7,7 +7,8 @@ tags: [index, moc, home]
 
 Authorized security research into e-bike motor firmware, controller hardware, and
 battery/charger protocols — derestriction, third-party battery & charger support,
-BMS handshake elimination, and full install/flash guides across 14 vendor ecosystems.
+BMS handshake elimination, and full install/flash guides across 14 vendor ecosystems
+(13 e-bike drive systems plus Xiaomi/Ninebot consumer scooters).
 
 > **Scope:** authorized penetration testing & embedded systems research. Every claim
 > is cited to a real source; unproven byte offsets are explicitly flagged as
@@ -17,7 +18,7 @@ BMS handshake elimination, and full install/flash guides across 14 vendor ecosys
 
 - [[Master Playbook]] — **the single entry point**: kill-chain, per-brand unlock tree, dealer-access matrix, $0 toolchain
 - [[00-Meta/MOCs/Master Index]] — full navigation map of the vault
-- [[02-Analysis/Notes/00-Index]] — side-by-side comparison of all 14 brands + cross-cutting findings
+- [[02-Analysis/Notes/00-Index]] — side-by-side comparison of every vendor note + cross-cutting findings
 
 ## Brand research notes
 
@@ -36,6 +37,7 @@ BMS handshake elimination, and full install/flash guides across 14 vendor ecosys
 | **Kelly** | [[02-Analysis/Notes/Kelly]] | ★★ |
 | **Phaserunner** | [[02-Analysis/Notes/Phaserunner]] | ★★ |
 | **VESC Based** | [[02-Analysis/Notes/VESC_Based]] | ★ fully open |
+| **Xiaomi / Ninebot** *(scooters, adjacent domain)* | [[02-Analysis/Notes/Xiaomi_Ninebot_Scooters]] | ★★★ BLE CFW + TEA/ECDSA signing |
 
 ## Key cross-cutting playbooks
 
