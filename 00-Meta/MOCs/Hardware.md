@@ -19,13 +19,24 @@ The per-brand PCB/MCU details live inside each [[00-Meta/Templates/Firmware Anal
 - [[05-Tools/Gadgets/logic-analyzer]] — sigrok/PulseView capture
 - [[05-Tools/Gadgets/usb-can-adapter]] — CANable/PCAN
 
-## MCU Pinouts (written so far)
+## MCU Pinouts
 
-- [[03-Hardware/MCU/STM32F103xB Pinout]] — the ubiquitous controller MCU
+| MCU | Where it shows up | Note |
+|-----|-------------------|------|
+| STM32F103xB | ubiquitous cheap controllers | [[03-Hardware/MCU/STM32F103xB Pinout]] |
+| STM32F4 | VESC-class controllers | [[03-Hardware/MCU/STM32F4 Pinout]] |
+| GD32F303 | Bafang CAN drive units | [[03-Hardware/MCU/GD32F303 Pinout]] |
+| STM8S105 / S207 | TSDZ2, KT controllers | [[03-Hardware/MCU/STM8S105 S207 Pinout]] |
+| MC9S12X (HCS12) | Brose drive units | [[03-Hardware/MCU/MC9S12X HCS12 Pinout]] |
+| Renesas M37512 | Panasonic drive units | [[03-Hardware/MCU/Renesas M37512 Pinout]] |
+| TMPM475 | Yamaha drive units | [[03-Hardware/MCU/TMPM475 Pinout]] |
 
-*Pinouts for the other families (STM32F3/F4/G4, NXP S32K, Infineon XMC, Renesas
-RH850, ESP32) are not yet written — add them as needed using the
+*Not yet written: NXP S32K, Infineon XMC, Renesas RH850, ESP32. Add them with the
 [[00-Meta/Templates/MCU Pinout|MCU Pinout template]].*
+
+## Board-level documentation
+
+- [[03-Hardware/PCB/Board-Level Notes]] — PCB index: test points, connectors, revisions
 
 ## Where the per-brand hardware lives
 

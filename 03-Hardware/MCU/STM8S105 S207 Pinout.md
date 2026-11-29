@@ -1,4 +1,6 @@
 ---
+title: "STM8S105 / STM8S207 Pinout"
+status: draft
 tags: [hardware, mcu, stm8, swim, pinout]
 mcu: "STM8S105 / STM8S207"
 core: "STM8 (8-bit)"

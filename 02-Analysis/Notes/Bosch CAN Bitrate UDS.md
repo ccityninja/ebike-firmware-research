@@ -1,5 +1,9 @@
 ---
+title: "Bosch BMS — CAN Bitrate & UDS Diagnostics (verified 2026-11)"
+status: draft
 tags: [analysis, bosch, can, uds, bms, bitrate, handshake]
+vendor: Bosch
+evidence: cited
 ---
 
 # Bosch BMS — CAN Bitrate & UDS Diagnostics (verified 2026-11)

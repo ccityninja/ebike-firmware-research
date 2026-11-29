@@ -1,4 +1,6 @@
 ---
+title: "Workflow: Initial Target Recon"
+status: draft
 tags: [workflow, recon, firmware, extraction, analysis]
 target: ""
 date_created: "{{date}}"

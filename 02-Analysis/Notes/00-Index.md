@@ -1,7 +1,9 @@
 ---
 title: eBike Controller Firmware — Index & Cross-Platform Comparison
+status: draft
 type: MOC
 tags: [ebike, firmware, index, moc]
+evidence: hypothesis
 ---
 
 # Index

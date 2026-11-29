@@ -1,4 +1,6 @@
 ---
+title: "TMPM475 Pinout"
+status: draft
 tags: [hardware, mcu, tmpm475, toshiba, swd, pinout]
 mcu: "TMPM475"
 core: "ARM Cortex-M4F (Toshiba TXZ series)"

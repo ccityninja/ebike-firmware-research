@@ -1,7 +1,8 @@
 ---
+title: "Side-Channel Power Analysis (SPA / DPA)"
+status: reference
 tags: [attack, side-channel, power-analysis, spa, dpa, key-extraction]
 date_created: "2026-11-28"
-status: deep-reference
 related:
   - "[[06-Docs/Standards/Fault Injection & Voltage Glitching]]"
   - "[[06-Docs/Standards/BMS Handshake Elimination]]"

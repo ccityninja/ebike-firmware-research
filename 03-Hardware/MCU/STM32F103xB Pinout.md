@@ -1,4 +1,6 @@
 ---
+title: "STM32F103xB Pinout (Medium-density)"
+status: draft
 tags: [hardware, mcu, stm32, pinout, datasheet]
 mcu_part: "STM32F103xB (Medium-density)"
 package: "LQFP48/64/100"

@@ -1,4 +1,6 @@
 ---
+title: "stm32flash"
+status: draft
 tags: [tool, cheatsheet, reference, firmware, stm32, extraction]
 tool_name: "stm32flash"
 category: "Flashing / Extraction"

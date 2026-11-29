@@ -1,9 +1,10 @@
 ---
+title: "Smart Battery System (SBS)"
+status: reference
 tags: [standard, protocol, smbus, bms, battery, sbs, i2c]
 protocol_name: "Smart Battery System (SBS)"
 layer: "application"
 date_created: "2026-11-28"
-status: deep-reference
 related:
   - "[[06-Docs/Standards/SMBus 2.0-3.0]]"
   - "[[06-Docs/Standards/BMS Handshake Elimination]]"

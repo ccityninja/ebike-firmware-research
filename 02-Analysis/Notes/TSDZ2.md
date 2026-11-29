@@ -1,10 +1,11 @@
 ---
 title: TSDZ2 (Tongsheng) — Firmware, Protocol & Derestriction Analysis
+status: active-research
 vendor: Tongsheng
 mcu: STM8S105C6 (STM8, Cortex-M0-less; Harvard 8-bit)
 bus: UART 9600 8N1 (TTL)
-status: active-research
 tags: [ebike, firmware, tsdz2, stm8, osf, uart]
+evidence: cited
 ---
 
 # 1. Overview & Ecosystem
@@ -50,7 +51,7 @@ There is **no BMS on the data bus** and **no charger handshake**. The controller
 
 Both directions are single fixed-format frames repeated at a fixed rate. Byte-level, from `hurzhurz/tsdz2/serial-communication.md` (captured from the stock firmware):
 
-### Motor → LCD (8 Hz, 9 bytes)
+## Motor → LCD (8 Hz, 9 bytes)
 
 | Byte | Example | Meaning |
 |---|---|---|
@@ -178,7 +179,7 @@ Speed-sensor connector (6-pin, male at motor) — **this is also the programming
 
 # 6. MCU & Chipset
 
-**STM8S105C6T6** — STMicroelectronics. 8-bit STM8 core (Harvard, 3-stage), 16 MHz internal RC (16 MHz HSI) or external crystal. 
+**STM8S105C6T6** — STMicroelectronics. 8-bit STM8 core (Harvard, 3-stage), 16 MHz internal RC (16 MHz HSI) or external crystal.
 - Flash 32 KB (10k write cycles), RAM 2 KB, EEPROM 1 KB (300k cycles).
 - Peripherals used: TIM1 (6-channel advanced timer → complementary PWM with dead-time), ADC1 (torque, battery voltage, temperature), UART1 (LCD), TIM2 (speed capture), AWU.
 - Debug: **SWIM** (Single Wire Interface Module) — one wire + RST + VCC + GND. No JTAG.

@@ -1,7 +1,8 @@
 ---
+title: "Motor Control Theory — FOC / PMSM / BLDC"
+status: reference
 tags: [reference, motor-control, foc, pmsm, bldc]
 date_created: "2026-11-28"
-status: deep-reference
 related:
   - "[[02-Analysis/Notes/VESC_Based]]"
   - "[[02-Analysis/Notes/ASI_Accel]]"

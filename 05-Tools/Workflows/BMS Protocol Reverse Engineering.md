@@ -1,4 +1,6 @@
 ---
+title: "Workflow — BMS Protocol Reverse Engineering"
+status: draft
 tags: [workflow, bms, smbus, i2c, can, uart, reverse-engineering]
 date_created: "2026-11-28"
 related:

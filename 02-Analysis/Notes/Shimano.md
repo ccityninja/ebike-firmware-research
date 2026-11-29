@@ -1,15 +1,17 @@
 ---
+title: "Shimano STEPS — Firmware / Hardware / Bus Protocol Research"
+status: complete
 tags: [analysis, shimano, steps, e-tube, di2, can, uart, bms, charger-handshake, speed-unlock, derestriction]
 vendor: Shimano
 system: STEPS / E-TUBE / Di2
 date_created: "2026-11-28"
-status: research-complete
 confidence: mixed (OEM-documented where cited to si.shimano.com; community-sourced where cited to forum/RE repos)
 related:
   - "[[02-Analysis/Notes/Yamaha]]"
   - "[[00-Meta/Templates/Firmware Analysis]]"
   - "[[00-Meta/MOCs/Patches]]"
   - "[[00-Meta/MOCs/Tools Index]]"
+evidence: hypothesis
 ---
 
 # Shimano STEPS — Firmware / Hardware / Bus Protocol Research

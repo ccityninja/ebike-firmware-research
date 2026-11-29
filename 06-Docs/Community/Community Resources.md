@@ -1,4 +1,6 @@
 ---
+title: "Community Resources Index"
+status: draft
 tags: [community, forums, github, resources, reference]
 date_created: "2026-11-28"
 ---

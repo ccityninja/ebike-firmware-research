@@ -1,4 +1,6 @@
 ---
+title: "OpenOCD Config: STM32F103 (Bafang BBS02/BBSHD, Tongsheng TSDZ2)"
+status: draft
 tags: [tool, config, openocd]
 target: "STM32F103 (BBS02/BBSHD/TSDZ2)"
 interface: "ST-Link V2/V3"

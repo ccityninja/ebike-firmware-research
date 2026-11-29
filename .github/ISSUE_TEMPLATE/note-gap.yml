@@ -1,0 +1,37 @@
+name: Note gap or thin note
+description: A topic the vault covers weakly, or not at all.
+title: "[gap] "
+labels: ["gap"]
+body:
+  - type: input
+    id: note
+    attributes:
+      label: Note (or area)
+      description: Vault path, e.g. 02-Analysis/Notes/Bafang, or "no note yet".
+      placeholder: 02-Analysis/Notes/…
+    validations:
+      required: true
+  - type: textarea
+    id: missing
+    attributes:
+      label: What is missing
+      description: Be specific — an offset, a protocol detail, a teardown step, a source.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources you already have
+      description: Links, datasheet section numbers, forum threads. Leave empty if none.
+    validations:
+      required: false
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: What evidence level should the gap be filled to?
+      options:
+        - cited (primary source)
+        - hypothesis (with a measurement procedure)
+        - unverified (a lead)
+    validations:
+      required: true

@@ -1,4 +1,6 @@
 ---
+title: "ST-Link"
+status: draft
 tags: [tool, cheatsheet, reference, flashing, stm32]
 tool_name: "ST-Link"
 category: "Flashing / Debugging"

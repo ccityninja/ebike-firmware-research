@@ -1,0 +1,44 @@
+name: Correct a claim
+description: A note states something wrong, outdated, or overconfident.
+title: "[correction] "
+labels: ["correction"]
+body:
+  - type: input
+    id: note
+    attributes:
+      label: Note
+      placeholder: 02-Analysis/Notes/…
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: The claim as written
+      description: Quote the sentence or table row.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What is actually true
+      description: Include the measurement or the source that shows it.
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Impact
+      options:
+        - Wrong and safety-relevant (could damage hardware or injure someone)
+        - Wrong technical detail (offset, pin, protocol byte)
+        - Overconfident wording (claim is plausible but unproven)
+        - Stale (hardware/firmware moved on)
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Datasheet page, logic-analyser capture, upstream repo link, or a reproduction procedure.
+    validations:
+      required: true

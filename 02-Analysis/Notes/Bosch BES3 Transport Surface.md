@@ -1,5 +1,9 @@
 ---
+title: "Bosch Smart System (BES3) — Transport Surface Map (verified 2026-11)"
+status: draft
 tags: [analysis, bosch, bes3, smart-system, usb, ble, can-fd, mcsp, ldi]
+vendor: Bosch
+evidence: cited
 ---
 
 # Bosch Smart System (BES3) — Transport Surface Map (verified 2026-11)

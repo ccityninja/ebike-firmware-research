@@ -1,4 +1,6 @@
 ---
+title: "Workflow — Static Analysis (Ghidra / IDA)"
+status: draft
 tags: [workflow, static-analysis, ghidra, ida, reverse-engineering]
 date_created: "2026-11-28"
 related:

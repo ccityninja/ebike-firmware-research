@@ -1,4 +1,6 @@
 ---
+title: "Bus Pirate"
+status: draft
 tags: [tool, gadget, bus-pirate, i2c, uart, spi]
 tool_name: "Bus Pirate"
 category: "Protocol Analysis Hardware"

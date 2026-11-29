@@ -1,4 +1,6 @@
 ---
+title: "MC9S12X (HCS12) Pinout"
+status: draft
 tags: [hardware, mcu, mc9s12, hcs12, bdm, pinout]
 mcu: "MC9S12X (HCS12 family)"
 core: "HCS12X (16-bit, Freescale/NXP)"

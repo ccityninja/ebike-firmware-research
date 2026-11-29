@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you reference this research, cite it as below."
+title: "eBike Firmware & Hardware Hacking — Research Vault"
+abstract: >-
+  Source-cited research into e-bike motor firmware, controller hardware, and
+  battery/charger protocols across 14 vendor ecosystems: the reverse-engineering
+  kill-chain, per-brand unlock paths, CAN/UDS/SBS protocol detail, MCU pinouts,
+  and a free toolchain.
+authors:
+  - family-names: Hay
+    given-names: Rod
+    alias: ccityninja
+    website: "https://github.com/ccityninja"
+version: 0.1.1
+date-released: 2026-11-29
+license: MIT
+repository-code: "https://github.com/ccityninja/ebike-firmware-research"
+keywords:
+  - ebike
+  - firmware
+  - reverse engineering
+  - embedded security
+  - can bus
+  - bms
+  - hardware hacking

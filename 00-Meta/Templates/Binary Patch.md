@@ -1,4 +1,6 @@
 ---
+title: "{{title}}"
+evidence: "unverified"
 tags: [template, patch, binary, modification]
 target_firmware: ""
 patch_type: "speed|throttle|bms|custom"
@@ -37,8 +39,8 @@ status: "draft"
 
 ## Related Notes
 
-- [[Analysis/Notes/{{target_firmware}}]]
-- [[Firmware/Images/{{target_firmware}}]]
+- [[02-Analysis/Notes/{{target_firmware}}]]
+- [[05-Tools/Scripts/patch_binary.py]]
 
 ## Tags
 

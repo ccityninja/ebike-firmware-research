@@ -1,9 +1,10 @@
 ---
+title: "UDS — Unified Diagnostic Services (ISO 14229)"
+status: reference
 tags: [standard, protocol, uds, diagnostic, iso, seed-key, security-access, flashing]
 protocol_name: "UDS (ISO 14229)"
 layer: "application"
 date_created: "2026-11-28"
-status: deep-reference
 related:
   - "[[06-Docs/Standards/ISO 15765 (Diagnostics on CAN)]]"
   - "[[06-Docs/Standards/ISO 11898]]"

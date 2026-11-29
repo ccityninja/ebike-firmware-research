@@ -1,15 +1,17 @@
 ---
+title: "Yamaha PWseries — Firmware / Hardware / Bus Protocol Research"
+status: complete
 tags: [analysis, yamaha, pwseries, pw-x3, battery-dongle, uart, can, bms, charger-handshake, speed-unlock, derestriction, emulator]
 vendor: Yamaha
 system: PWseries / PW-X series / PASB6 / Giant SyncDrive
 date_created: "2026-11-28"
-status: research-complete
 confidence: mixed (OEM-documented where cited to yamaha-motor / dealer manuals; community-sourced where cited to RECESSIM, pedelecforum, GitHub)
 related:
   - "[[02-Analysis/Notes/Shimano]]"
   - "[[00-Meta/Templates/Firmware Analysis]]"
   - "[[00-Meta/MOCs/Patches]]"
   - "[[00-Meta/MOCs/Tools Index]]"
+evidence: cited
 ---
 
 # Yamaha PWseries — Firmware / Hardware / Bus Protocol Research
@@ -293,7 +295,7 @@ Separate small PCB at the bottom bracket, strain-gauge-based. Signal conditions 
 | Element | Detail |
 |---|---|
 | BMS type | **TI fuel-gauge BMS running in host mode** |
-| Failure mode | Latches a **non-recoverable "AFE Fault"** if any cell group <≈2.5 V or if it loses sight of the cells | 
+| Failure mode | Latches a **non-recoverable "AFE Fault"** if any cell group <≈2.5 V or if it loses sight of the cells |
 | Implication | Deep-discharge / cell-disconnect with pack live = brick |
 
 > The PASB6 BMS is a **TI fuel gauge + AFE in host mode** — the same architectural pattern as Shimano's Renesas+BQ77PL900, but a different TI part family. Neither brand puts the auth in the protection chip; both put it in the host MCU.

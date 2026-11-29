@@ -42,12 +42,12 @@ date_created: "{{date}}"
 
 ## Tools for Analysis
 
-- [[Tools/Scripts/{{script_name}}]]
+- [[05-Tools/Scripts/{{script_name}}]]
 
 ## References
 
-- [[Standards/{{standard_name}}]]
-- [[Vendor/{{vendor_docs}}]]
+- [[06-Docs/Standards/{{standard_name}}]]
+- [[02-Analysis/Notes/{{vendor_docs}}]]
 
 ## Tags
 

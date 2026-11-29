@@ -1,4 +1,6 @@
 ---
+title: "Ghidra Config for eBike Firmware"
+status: draft
 tags: [tool, config, ghidra]
 architecture: "ARM Cortex-M (Thumb-2)"
 purpose: "Ghidra analyzer + data types for eBike firmware"
@@ -6,7 +8,7 @@ date_created: "2026-11-28"
 related:
   - "[[05-Tools/Workflows/Static Analysis]]"
   - "[[05-Tools/Workflows/Firmware Extraction]]"
-  - "[[05-Tools/Scripts/find_ebike_functions]]"
+  - "[[05-Tools/Scripts/find_ebike_functions.py]]"
 ---
 
 # Ghidra Config for eBike Firmware

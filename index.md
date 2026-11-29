@@ -7,7 +7,8 @@ tags: [index, moc, home]
 
 Authorized security research into e-bike motor firmware, controller hardware, and
 battery/charger protocols — derestriction, third-party battery & charger support,
-BMS handshake elimination, and full install/flash guides across 14 vendor ecosystems.
+BMS handshake elimination, and full install/flash guides across 14 vendor ecosystems
+(13 e-bike drive systems plus Xiaomi/Ninebot consumer scooters).
 
 > **Scope:** authorized penetration testing & embedded systems research. Every claim
 > is cited to a real source; unproven byte offsets are explicitly flagged as
@@ -17,25 +18,26 @@ BMS handshake elimination, and full install/flash guides across 14 vendor ecosys
 
 - [[Master Playbook]] — **the single entry point**: kill-chain, per-brand unlock tree, dealer-access matrix, $0 toolchain
 - [[00-Meta/MOCs/Master Index]] — full navigation map of the vault
-- [[02-Analysis/Notes/00-Index]] — side-by-side comparison of all 14 brands + cross-cutting findings
+- [[02-Analysis/Notes/00-Index]] — side-by-side comparison of every vendor note + cross-cutting findings
 
 ## Brand research notes
 
-| Brand | Note | Handshake difficulty |
-|-------|------|----------------------|
-| **Bafang** | [[02-Analysis/Notes/Bafang]] | ★★ plaintext CAN |
-| **Bosch** | [[02-Analysis/Notes/Bosch]] | ★★★★ challenge/response |
-| **Brose** | [[02-Analysis/Notes/Brose]] | ★★★ |
-| **Shimano** | [[02-Analysis/Notes/Shimano]] | ★★★★ BPSK eTube |
-| **Yamaha** | [[02-Analysis/Notes/Yamaha]] | ★★★ solved |
-| **TSDZ2** | [[02-Analysis/Notes/TSDZ2]] | ★ voltage-only |
-| **Ananda** | [[02-Analysis/Notes/Ananda]] | ★★ |
-| **KT / Generic** | [[02-Analysis/Notes/KT_Generic]] | ★ voltage-only |
-| **VOTOL** | [[02-Analysis/Notes/VOTOL]] | ★★ |
-| **ASI / Accel** | [[02-Analysis/Notes/ASI_Accel]] | ★★ |
-| **Kelly** | [[02-Analysis/Notes/Kelly]] | ★★ |
-| **Phaserunner** | [[02-Analysis/Notes/Phaserunner]] | ★★ |
-| **VESC Based** | [[02-Analysis/Notes/VESC_Based]] | ★ fully open |
+| Brand | Note | Handshake difficulty | Status | Evidence |
+|-------|------|----------------------|--------|----------|
+| **Bafang** | [[02-Analysis/Notes/Bafang]] | ★★ plaintext CAN | `reference` | `cited` |
+| **Bosch** | [[02-Analysis/Notes/Bosch]] | ★★★★ challenge/response | `reference` | `cited` |
+| **Brose** | [[02-Analysis/Notes/Brose]] | ★★★ | `reference` | `cited` |
+| **Shimano** | [[02-Analysis/Notes/Shimano]] | ★★★★ BPSK eTube | `complete` | `hypothesis` |
+| **Yamaha** | [[02-Analysis/Notes/Yamaha]] | ★★★ solved | `complete` | `cited` |
+| **TSDZ2** | [[02-Analysis/Notes/TSDZ2]] | ★ voltage-only | `active-research` | `cited` |
+| **Ananda** | [[02-Analysis/Notes/Ananda]] | ★★ | `active-research` | `hypothesis` |
+| **KT / Generic** | [[02-Analysis/Notes/KT_Generic]] | ★ voltage-only | `active-research` | `cited` |
+| **VOTOL** | [[02-Analysis/Notes/VOTOL]] | ★★ | `active-research` | `cited` |
+| **ASI / Accel** | [[02-Analysis/Notes/ASI_Accel]] | ★★ | `active-research` | `cited` |
+| **Kelly** | [[02-Analysis/Notes/Kelly]] | ★★ | `active-research` | `cited` |
+| **Phaserunner** | [[02-Analysis/Notes/Phaserunner]] | ★★ | `active-research` | `cited` |
+| **VESC Based** | [[02-Analysis/Notes/VESC_Based]] | ★ fully open | `active-research` | `cited` |
+| **Xiaomi / Ninebot** *(scooters, adjacent domain)* | [[02-Analysis/Notes/Xiaomi_Ninebot_Scooters]] | ★★★ BLE CFW + TEA/ECDSA signing | `active-research` | `unverified` |
 
 ## Key cross-cutting playbooks
 

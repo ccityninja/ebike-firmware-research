@@ -1,4 +1,6 @@
 ---
+title: "Renesas M37512 Pinout"
+status: draft
 tags: [hardware, mcu, renesas, m37512, 6502, pinout]
 mcu: "Renesas M37512"
 core: "8-bit (6502-compatible)"

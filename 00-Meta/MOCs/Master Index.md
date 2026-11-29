@@ -15,6 +15,15 @@ Top-level navigation for the entire eBike firmware research vault.
 - [[00-Meta/MOCs/Hardware]] — PCB, MCU pinouts, datasheets, JTAG
 - [[00-Meta/MOCs/Patches]] — speed unlocks, BMS mods, custom firmware
 - [[00-Meta/MOCs/Standards]] — protocols, vendor docs, community resources
+- [[00-Meta/MOCs/Firmware Analysis]] — per-brand firmware analysis workflow
+
+## Reference and process
+
+- [[06-Docs/Glossary]] — terminology used across the vault
+- [[02-Analysis/Evidence Matrix]] — what each note's claims rest on
+- [[06-Docs/Firmware Manifest]] — image hashes behind the offsets
+- [[CONTRIBUTING]] — evidence levels, schema, review rules
+- [[CHANGELOG]] — what changed, per release
 
 ## Brand Notes (the consolidated research deliverable)
 

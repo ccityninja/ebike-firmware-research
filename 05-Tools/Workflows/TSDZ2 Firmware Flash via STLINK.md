@@ -1,4 +1,6 @@
 ---
+title: "Workflow — TSDZ2 Firmware Flash via ST-Link (OSF)"
+status: draft
 tags: [workflow, tsdz2, flashing, stlink, osf]
 date_created: "2026-11-28"
 ---

@@ -1,10 +1,11 @@
 ---
 title: Grin Phaserunner / Baserunner — ASI-based FOC Controller, CA3 Integration & Limits
+status: active-research
 vendor: "Grin Technologies (hardware lineage: Accelerated Systems Inc.)"
 mcu: "ASI BAC-class MCU (STM32/Renesas family; see ASI_Accel note)"
 bus: "CAN (to Cycle Analyst CA3), serial config via BACDoor/Phaserunner Suite"
-status: active-research
 tags: [ebike, firmware, phaserunner, baserunner, grin, asi, ca3, can]
+evidence: cited
 ---
 
 # 1. Overview & Ecosystem

@@ -1,4 +1,6 @@
 ---
+title: "STM32 SWD Pinout (Debug Interface)"
+status: draft
 tags: [hardware, jtag, swd, stm32, debug]
 mcu_part: "STM32 (all families)"
 package: "LQFP/QFN"

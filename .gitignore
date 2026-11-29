@@ -5,3 +5,14 @@
 
 # Local scratch (none should be committed)
 *.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.venv-tests/
+.pytest_cache/
+
+# Node cache used by local markdownlint runs
+.npmcache/
+node_modules/

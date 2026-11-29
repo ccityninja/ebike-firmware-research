@@ -1,4 +1,6 @@
 ---
+title: "binwalk"
+status: draft
 tags: [tool, cheatsheet, reference, firmware, extraction]
 tool_name: "binwalk"
 category: "Firmware Extraction"

@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: Tool tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install test dependencies
+        run: pip install pytest pyyaml
+      - name: Run tests
+        run: pytest tests/ -q
+
+  docs:
+    name: Vault integrity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Wikilinks resolve
+        run: python 05-Tools/Scripts/check_wikilinks.py
+      - name: Frontmatter schema
+        run: python 05-Tools/Scripts/check_frontmatter.py
+      - name: Evidence matrix is current
+        run: python 05-Tools/Scripts/build_evidence_matrix.py --check
+      - name: Markdown style
+        run: npx --yes markdownlint-cli2 "**/*.md" "#node_modules"

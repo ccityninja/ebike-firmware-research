@@ -1,9 +1,10 @@
 ---
+title: "Firmware Signing — TEA / ECDSA (Scooter CFW Gate)"
+status: reference
 tags: [standard, crypto, signing, tea, ecdsa, firmware, cfw]
 protocol_name: "Firmware Signing (TEA / ECDSA)"
 layer: "application (boot integrity)"
 date_created: "2026-11-28"
-status: deep-reference
 related:
   - "[[02-Analysis/Notes/Xiaomi_Ninebot_Scooters]]"
   - "[[06-Docs/Standards/BLE (Scooter App Channel)]]"
