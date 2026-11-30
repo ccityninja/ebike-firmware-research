@@ -14,6 +14,8 @@ related:
 
 # Shimano STEPS — Firmware / Hardware / Bus Protocol Research
 
+> **⭐ TL;DR (plain English):** This note collects everything publicly known about how Shimano STEPS e-bike systems are built and how their parts (display, motor, battery, charger) talk to each other. Shimano keeps its internal messages (the byte-level "protocol") secret — the only detailed public knowledge comes from hobbyists who reverse-engineered the older, first-generation batteries, which use a simple two-wire serial link (UART). On those older batteries the charger-and-battery "handshake" is fully mapped and there is no per-bike pairing, but the harder part — getting a non-Shimano battery to run the bike — is **not publicly solved**; what the motor itself checks is unknown. Newer systems moved to a different bus (CAN) and a higher-voltage signalling scheme (E-TUBE), and you must not assume the old documented behaviour carries over. In short: some things are known and documented, some are community-guessed, and the key motor-side gap is openly admitted as unsolved.
+
 > **Scope note.** This document consolidates the public technical record on Shimano STEPS drive systems: hardware, bus topology, the E-TUBE link layer, the battery↔charger↔motor UART handshake, and the derestriction ecosystem. Everything below is sourced. Where a claim is OEM-documented it is cited to `si.shimano.com` (Shimano's own technical portal). Where it is community reverse-engineering it is cited to the specific GitHub repo / forum thread, and is flagged `[COMMUNITY]`. **The community record is the only public source for the byte-level protocol** — Shimano does not publish it.
 
 ---

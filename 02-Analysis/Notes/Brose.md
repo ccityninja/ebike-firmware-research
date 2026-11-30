@@ -4,6 +4,7 @@
 > Companion document: [[02-Analysis/Notes/Bosch]]
 > Scope: Brose Drive S / Drive T / Drive C / Drive S-Mag, Specialized 1.x / 2.x / 3.1 and SL motors, and the Specialized TCU / MasterMind TCU.
 > **Headline result: Brose is the one major platform where a full drive-unit firmware dump has been publicly demonstrated and published.**
+> **⭐ TL;DR (plain English):** Brose is the brand where serious firmware work is actually possible. Unlike Bosch, its motor uses an older 16-bit microcontroller (a small computer chip — here a Motorola/Freescale MC9S12XEQ512) rather than a modern one with strong built-in protection, and its copy-protection can be defeated with the same cheap programming tools people use to read car engine computers (VVDI-Prog, X-Prog, UPA-USB). The firmware has been fully copied out and confirmed by three separate programmers, and a public data file describing its messages on the CAN bus exists. Because Brose ships the same circuit board across its whole motor range and only the firmware decides whether a unit is 25 km/h or 45 km/h, a 45 km/h "S-Pedelec" image can be cloned onto a slower unit, or its tuning maps edited. Brose also has a documented 5-volt signal trick that lets third-party chargers work, and Specialized-branded bikes (Levo etc.) add their own control unit (TCU) on top, which is a separate attack target. The note does not claim battery authentication is solved.
 
 ---
 

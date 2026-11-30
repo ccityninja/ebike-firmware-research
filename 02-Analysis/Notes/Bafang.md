@@ -12,6 +12,8 @@ related: ["[[00-Meta/MOCs/Master Index]]", "[[02-Analysis/Notes/Bosch]]", "[[02-
 
 # Bafang — Firmware, Bus Protocol, Hardware & Handshake Bypass
 
+> **⭐ TL;DR (plain English):** This note is a hands-on guide to how Bafang e-bike motors talk to their batteries, chargers and displays, and where those conversations can be interfered with. The good news for tinkerers is that there is no real secret code to break: the motor talks in simple, unencrypted messages ("CAN" and "UART" are just two kinds of wiring/talking styles), and the firmware inside most models is either not locked at all or compressed-but-unlocked. What actually stops you is "liveness" — the motor wants to hear constant pings from a battery, and Bafang's "smart" charger insists on a special signal on a third wire before it will start charging. So the real work is two separate jobs: fake a battery that keeps pinging (battery side), and get around the charger's extra wire (charger side). For the popular BBS02/BBSHD motors there are mature open-source replacement firmwares (BBS-FW, EBiCS) that let you simply swap the maker's software out. The main unknowns are spelled out honestly per model — e.g. the exact chip isn't publicly confirmed for every M-series variant.
+
 > [!abstract] What this document is
 > A single consolidated reference for Bafang mid-drive (M-series, BBS, G-series/Ultra) firmware and hardware, organised so that each section ends in something you can execute: a byte sequence, a command line, a pinout, or a decision.
 > **Every factual claim carries a source link.** Where a claim is community-derived or unverified, it is marked inline. Where a byte location is asserted but not publicly proven, it says so — no invented offsets.

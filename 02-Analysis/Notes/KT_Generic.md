@@ -9,6 +9,8 @@ tags: [ebike, firmware, kt, kunteng, stm8, osec, uart]
 
 # 1. Overview & Ecosystem
 
+> **⭐ TL;DR (plain English):** The "KT" controller is the cheap, no-name motor brain found on a huge share of budget e-bikes. It's really two little computers — the controller and the handlebar display — connected by a simple serial wire (UART, a plain 3-wire data link) and it's unusually open: the display is the "trusted boss" that tells the controller things like "what speed limit?" and "what assist level?", so either replacing that display with a tiny microcontroller or reflashing the controller (with a free community firmware called OSEC, built around an STM8 chip) hands you the whole settings menu. The easy win needs no soldering or flashing: you can poke at the setup menu (the P- and C-parameters) on the display, or fake the display's message with the speed limit set to "unlimited" (`0x00`). The honest limits: it's a basic voltage-only system with no battery handshake and no charger talking, so any normal battery and charger work fine, but the real cap is the hardware (6 big power transistors and one current-measuring shunt) — pushing 750 W+ uphill will cook it no matter what the firmware says. The catch on some cheap boards (the "ZWS" version): they have no phase-current sensor, so the free firmware's motor control runs in a degraded mode.
+
 The "KT controller" family is the **largest installed base of cheap, hackable e-bike controllers in the world**. Kunteng (KT) builds the controller *and* the KT-LCD3/LCD5/LCD7 displays as a matched pair. BMSBattery sold the same silicon as the **S06S (6-FET, 250–350 W)** and **S12S (12-FET, 500 W)**. Countless no-name units are clones.
 
 | Model | FETs | Typical power | MCU | Notes |

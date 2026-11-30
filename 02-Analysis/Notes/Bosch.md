@@ -3,6 +3,7 @@
 > Authorized security research · Obsidian vault: `01-Research/eBike-Firmware/02-Analysis/Notes/`
 > Companion document: [[02-Analysis/Notes/Brose]]
 > Scope: Bosch eBike System 2 (BES2, Gen 2/3/4) and the smart system (BES3, Gen 4-Smart/Gen 5), with emphasis on the **BMS/charger authentication handshake** and how to defeat it.
+> **⭐ TL;DR (plain English):** Bosch e-bike motors are the hardest mainstream brand to hack at the "brain" level (the motor's internal firmware, which nobody has publicly copied out — it's locked down with secure boot and dealer-signed updates). The real weak point is the electronic "password handshake" that the motor, battery, and charger use to recognise each other over a shared wire network called a CAN bus (a two-wire industrial network Bosch calls the "eBike Bus"). A third-party charger can be made to work by faking the charger side of that handshake (a documented 5-volt signal-line trick), because the charger dock stays at 0 V until the battery approves it. A third-party battery on a Bosch bike, however, cannot realistically be used, because the battery-to-motor challenge-response (a question-and-answer check meant to prove the battery is genuine) has been captured on the wire but no working solver has been published. The speed-limit "unlock" most people buy is not a hack at all — it's the official region setting changed with a dealer tool.
 
 ---
 

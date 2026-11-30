@@ -9,6 +9,8 @@ tags: [ebike, firmware, tsdz2, stm8, osf, uart]
 
 # 1. Overview & Ecosystem
 
+> **⭐ TL;DR (plain English):** The TSDZ2 (made by Tongsheng, also sold under many kit names) is a mid-drive e-bike motor and the most reverse-engineered one in the world, mainly thanks to one project: casainho's open-source firmware (OSF), now hosted by the `OpenSource-EBike-firmware` GitHub org. Its controller is an STM8S105C6 chip and it talks to the display over a simple UART serial line (a basic two-wire serial link, 9600 baud, 8N1) with fixed-format frames — the note gives a byte-by-byte breakdown of the motor-to-display messages, including how speed is encoded as a timing period rather than a speed value. There is no battery-management system (BMS) on the data bus and no charger handshake, so the "ecosystem" is just two power wires plus an enable line from the display. The original firmware is frozen, not dead: the OSF README says the project is no longer in development and points to swapping in a small cheap VESC controller, but the source is complete, thousands of units run it, and it remains the reference description of the stock protocol.
+
 The TSDZ2 is a **torque-sensing mid-drive** drive unit sold under Tongsheng brand and rebadged under dozens of kit/marketing names. It is the single most reverse-engineered e-bike motor on Earth because of one project: **casainho's flexible Open Source Firmware (OSF)**, now under the `OpenSource-EBike-firmware` GitHub org.
 
 | Generation | Controller | Motor | Notes |
