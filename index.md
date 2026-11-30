@@ -22,6 +22,8 @@ BMS handshake elimination, and full install/flash guides across 14 vendor ecosys
 - [[Flashable Firmware Index]] — **what firmware we can actually flash today** (downloads + methods)
 - [[Limits — What You Can and Can't Do]] — **per-brand can/can't matrix** (the honest reality)
 - [[First Flashing Session — TSDZ2]] — **hands-on**: your first firmware flash, step-by-step
+- [[Ways to Talk to Your Bike]] — **comms decision guide**: CAN / UART / SMBus / BLE / SWD, and how to spot which one
+- [[CAN Bus Hands-On Guide]] — **hands-on CAN**: sniff, decode, query (UDS), inject — step-by-step
 - [[00-Meta/MOCs/Master Index]] — full navigation map of the vault
 - [[02-Analysis/Notes/00-Index]] — side-by-side comparison of every vendor note + cross-cutting findings
 
