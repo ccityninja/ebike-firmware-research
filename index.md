@@ -24,6 +24,7 @@ BMS handshake elimination, and full install/flash guides across 14 vendor ecosys
 - [[First Flashing Session — TSDZ2]] — **hands-on**: your first firmware flash, step-by-step
 - [[Ways to Talk to Your Bike]] — **comms decision guide**: CAN / UART / SMBus / BLE / SWD, and how to spot which one
 - [[CAN Bus Hands-On Guide]] — **hands-on CAN**: sniff, decode, query (UDS), inject — step-by-step
+- [[Hacks & Mods — Plain-Language Walkthroughs]] — **the actual hacks**: speed unlocks, BMS/charger bypass, other mods — per brand, in plain words
 - [[00-Meta/MOCs/Master Index]] — full navigation map of the vault
 - [[02-Analysis/Notes/00-Index]] — side-by-side comparison of every vendor note + cross-cutting findings
 
