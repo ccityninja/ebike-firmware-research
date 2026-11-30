@@ -16,6 +16,13 @@ related:
 
 # Panasonic GX / FIT — Firmware / Hardware / Bus Protocol Research
 
+> **⭐ TL;DR (plain English):** "Panasonic e-bike" isn't one thing — it's three
+> different systems sharing a brand name. The good news: Panasonic drive units
+> are among the *easier* ones to work with, because their brain chip (a
+> Renesas M37512) has **no read-protection** — you can read the software out
+> with a cheap programmer. No free replacement firmware exists yet, but reading
+> and understanding the stock firmware is genuinely doable.
+
 > **The one thing to understand first.** "Panasonic e-bike" is **three completely different systems** that share a brand name but have nothing in common at the comms layer. Treating them as one is the #1 error in every forum thread on this topic. They are:
 >
 > 1. **Classic Panasonic (no FIT)** — GX0 / GX Ultimate / GX Power Plus / GXM, ~2015–2021. Proprietary serial link. **The 160-bit challenge-response battery lives here.**

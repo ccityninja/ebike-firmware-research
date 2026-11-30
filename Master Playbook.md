@@ -7,6 +7,9 @@ date_created: "2026-11-28"
 
 # 🛠️ Master Playbook — eBike Firmware & Hardware Hacking
 
+> **New here / just want answers?** → [[Plain English Guide]] (no jargon) ·
+> [[Glossary]] (word meanings) · [[Flashable Firmware Index]] (what we can flash today)
+>
 > **One note to rule the whole vault.** This is the single entry point: the full
 > kill-chain, the per-brand unlock decision tree, the dealer-access reality, and
 > the $0 toolchain — every section links down into the detailed notes.

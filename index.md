@@ -16,7 +16,10 @@ BMS handshake elimination, and full install/flash guides across 14 vendor ecosys
 
 ## Start here
 
+- [[Plain English Guide]] — **new to all this?** Start here — plain answers, no jargon
+- [[Glossary]] — every scary word explained in one line
 - [[Master Playbook]] — **the single entry point**: kill-chain, per-brand unlock tree, dealer-access matrix, $0 toolchain
+- [[Flashable Firmware Index]] — **what firmware we can actually flash today** (downloads + methods)
 - [[00-Meta/MOCs/Master Index]] — full navigation map of the vault
 - [[02-Analysis/Notes/00-Index]] — side-by-side comparison of every vendor note + cross-cutting findings
 

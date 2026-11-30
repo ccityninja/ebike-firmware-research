@@ -9,6 +9,15 @@ tags: [ebike, firmware, phaserunner, baserunner, grin, asi, ca3, can]
 
 # 1. Overview & Ecosystem
 
+> **⭐ TL;DR (plain English):** The Phaserunner (and its smaller sibling, the
+> Baserunner) is a high-quality motor controller sold by Grin Technologies —
+> it's really an ASI controller with Grin's polish on top. **You don't flash
+> it with custom firmware — you tune it with free software** (Phaserunner
+> Suite) over a serial cable, and it has a *two-layer* speed limit (the CA3
+> display *and* the controller itself). Derestricting means changing settings
+> in both places. No soldering, no special hardware — just a cable and a
+> laptop.
+
 **Grin Technologies** (Vancouver, `ebikes.ca`) sells the **Phaserunner** and **Baserunner** as their flagship field-oriented controllers. The hardware is **ASI BAC-derived** — Grin licenses/rebrands the BAC platform and wraps it in their own documentation, harnesses, and the **Cycle Analyst** ecosystem. This is the single most important fact about the family: *the Phaserunner note is the ASI note, plus Grin's application layer and minus ASI's OEM lock-outs.*
 
 | Product | Lineage / class | Typical use | Key trait |

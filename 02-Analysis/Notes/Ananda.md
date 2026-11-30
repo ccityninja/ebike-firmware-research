@@ -9,6 +9,14 @@ tags: [ebike, firmware, ananda, stm32, can, mid-drive]
 
 # 1. Overview & Ecosystem
 
+> **⭐ TL;DR (plain English):** Ananda is a big Chinese motor maker (think
+> "Bafang's quieter sibling") — their motors are inside lots of Decathlon and
+> budget-brand e-bikes. **The honest news: there is no public way to unlock or
+> re-flash them yet.** No free software exists, no published protocol. You can
+> still derestrict most of them by *spoofing* the speed signal, but you can't
+> load custom firmware. This note documents what *is* known (the CAN frame IDs
+> people have guessed from reverse-engineering the display) and what isn't.
+
 **Ananda Drive Techniques** (Suzhou) is one of the largest Chinese mid-drive OEMs after Bafang. Their drives appear on Decathlon, Canyon-adjacent budget brands, and a large share of white-label e-bikes; they also sell direct through `ananda-drive.com` (catalogue: `.../catalog-2026-ebike-compressed.pdf`).
 
 | Motor | Class | Nominal | Notable |
