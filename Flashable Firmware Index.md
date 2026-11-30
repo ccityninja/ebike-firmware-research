@@ -132,16 +132,20 @@ loaded over Bluetooth (BLE) — no cable, no programmer.
 
 ---
 
-## What does NOT have a public flash path (be honest)
+## What does NOT have a public flash path
 
-| Brand | Status | Why |
+**Full can/can't matrix lives in [[Limits — What You Can and Can't Do]]** — that
+note has the per-brand "can do / can't do / why" table, backed by the brand
+notes. The short version:
+
+| Brand | Flash path | One-line why |
 |---|---|---|
-| **Bosch** | ❌ No public dump | Secure boot — no public firmware, no flash path. See [[02-Analysis/Notes/Bosch]] |
-| **Shimano** | ⚠️ Drive write = $150 dongle | Battery side has free tooling (BT-E60xx). See [[02-Analysis/Notes/Shimano]] |
-| **Brose** | ✅ but different route | No OSS firmware, but flash *is* readable/writable via BDM (USBDM). See [[02-Analysis/Notes/Brose]] |
-| **Yamaha** | ✅ emulator route | See [[02-Analysis/Notes/Yamaha]] |
-| **Panasonic** | ⚠️ readable, no OSS | Renesas M37512, cheap programmer reads it, but no replacement firmware exists. See [[02-Analysis/Notes/Panasonic]] |
-| **Ananda** | ❌ nothing | No firmware path, no protocol. Explicitly flagged as a gap. See [[02-Analysis/Notes/Ananda]] |
+| **Bosch** | ❌ None | Secure boot + CAN auth, no public dump |
+| **Shimano** | ⚠️ $150 dongle (drive) | Battery side is free |
+| **Brose** | ✅ (read/write, no OSS) | 16-bit MCU, programmer-bypassable |
+| **Yamaha** | ✅ emulator route | Handshake solved via emulation |
+| **Panasonic** | ⚠️ read-only | No replacement firmware exists |
+| **Ananda** | ❌ nothing | No path, no protocol — flagged gap |
 
 ---
 

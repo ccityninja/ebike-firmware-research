@@ -20,6 +20,8 @@ BMS handshake elimination, and full install/flash guides across 14 vendor ecosys
 - [[Glossary]] — every scary word explained in one line
 - [[Master Playbook]] — **the single entry point**: kill-chain, per-brand unlock tree, dealer-access matrix, $0 toolchain
 - [[Flashable Firmware Index]] — **what firmware we can actually flash today** (downloads + methods)
+- [[Limits — What You Can and Can't Do]] — **per-brand can/can't matrix** (the honest reality)
+- [[First Flashing Session — TSDZ2]] — **hands-on**: your first firmware flash, step-by-step
 - [[00-Meta/MOCs/Master Index]] — full navigation map of the vault
 - [[02-Analysis/Notes/00-Index]] — side-by-side comparison of every vendor note + cross-cutting findings
 
